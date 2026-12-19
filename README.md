@@ -9,7 +9,7 @@ Ionian Oceanic and Atmospheric Administration (IOAA)
 
 [![License: CC BY-NC-ND 4.0](https://img.shields.io/badge/License-CC%20BY--NC--ND%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc-nd/4.0/)
 ![IGS sheets](https://img.shields.io/badge/IGS%20sheets-17-1f4e79.svg)
-![IOAA plates](https://img.shields.io/badge/IOAA%20plates-1-0b6e99.svg)
+![IOAA plates](https://img.shields.io/badge/IOAA%20plates-2-0b6e99.svg)
 
 </div>
 
@@ -91,8 +91,9 @@ identified resources and reserves by nation, calibrated to Earth totals.
 | Plate | Title | Map | Overlays |
 |---|---|---|---|
 | 1a | Temperature: annual mean and annual range | [`ioaa_plate1a_temperature_annual.png`](IOAA/Map/ioaa_plate1a_temperature_annual.png) | [`ioaa_plate1a_ann_overlay.png`](IOAA/Overlay/ioaa_plate1a_ann_overlay.png) (annual mean)<br>[`ioaa_plate1a_range_overlay.png`](IOAA/Overlay/ioaa_plate1a_range_overlay.png) (annual range) |
+| 1b | Temperature: January and July | [`ioaa_plate1b_temperature_jan_jul.png`](IOAA/Map/ioaa_plate1b_temperature_jan_jul.png) | [`ioaa_plate1b_jan_overlay.png`](IOAA/Overlay/ioaa_plate1b_jan_overlay.png) (January)<br>[`ioaa_plate1b_jul_overlay.png`](IOAA/Overlay/ioaa_plate1b_jul_overlay.png) (July) |
 
-Plates 1b (January and July) and 1c (extremes) are in preparation.
+Plate 1c (extremes) is in preparation.
 
 ## Technical specifications
 
