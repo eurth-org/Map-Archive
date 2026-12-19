@@ -9,7 +9,7 @@ Ionian Oceanic and Atmospheric Administration (IOAA)
 
 [![License: CC BY-NC-ND 4.0](https://img.shields.io/badge/License-CC%20BY--NC--ND%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc-nd/4.0/)
 ![IGS sheets](https://img.shields.io/badge/IGS%20sheets-17-1f4e79.svg)
-![IOAA plates](https://img.shields.io/badge/IOAA%20plates-3-0b6e99.svg)
+![IOAA plates](https://img.shields.io/badge/IOAA%20plates-4-0b6e99.svg)
 
 </div>
 
@@ -94,8 +94,9 @@ identified resources and reserves by nation, calibrated to Earth totals.
 | 1a | Temperature: annual mean and annual range | [`ioaa_plate1a_temperature_annual.png`](IOAA/Map/ioaa_plate1a_temperature_annual.png) | [`ioaa_plate1a_ann_overlay.png`](IOAA/Overlay/ioaa_plate1a_ann_overlay.png) (annual mean)<br>[`ioaa_plate1a_range_overlay.png`](IOAA/Overlay/ioaa_plate1a_range_overlay.png) (annual range) | [`IOAA_Plate_1a_Temperature_Annual_Map.psd`](IOAA/PSD/IOAA_Plate_1a_Temperature_Annual_Map.psd)<br>[`IOAA_Plate_1a_Temperature_Annual_Ann_Overlay.psd`](IOAA/PSD/IOAA_Plate_1a_Temperature_Annual_Ann_Overlay.psd)<br>[`IOAA_Plate_1a_Temperature_Annual_Range_Overlay.psd`](IOAA/PSD/IOAA_Plate_1a_Temperature_Annual_Range_Overlay.psd) |
 | 1b | Temperature: January and July | [`ioaa_plate1b_temperature_jan_jul.png`](IOAA/Map/ioaa_plate1b_temperature_jan_jul.png) | [`ioaa_plate1b_jan_overlay.png`](IOAA/Overlay/ioaa_plate1b_jan_overlay.png) (January)<br>[`ioaa_plate1b_jul_overlay.png`](IOAA/Overlay/ioaa_plate1b_jul_overlay.png) (July) | [`IOAA_Plate_1b_Temperature_Jan_Jul_Map.psd`](IOAA/PSD/IOAA_Plate_1b_Temperature_Jan_Jul_Map.psd)<br>[`IOAA_Plate_1b_Temperature_Jan_Jul_Jan_Overlay.psd`](IOAA/PSD/IOAA_Plate_1b_Temperature_Jan_Jul_Jan_Overlay.psd)<br>[`IOAA_Plate_1b_Temperature_Jan_Jul_Jul_Overlay.psd`](IOAA/PSD/IOAA_Plate_1b_Temperature_Jan_Jul_Jul_Overlay.psd) |
 | 1c | Temperature: extremes | [`ioaa_plate1c_temperature_extremes.png`](IOAA/Map/ioaa_plate1c_temperature_extremes.png) | [`ioaa_plate1c_tmax_overlay.png`](IOAA/Overlay/ioaa_plate1c_tmax_overlay.png) (mean daily maximum, warmest month)<br>[`ioaa_plate1c_tmin_overlay.png`](IOAA/Overlay/ioaa_plate1c_tmin_overlay.png) (mean daily minimum, coldest month) | [`IOAA_Plate_1c_Temperature_Extremes_Map.psd`](IOAA/PSD/IOAA_Plate_1c_Temperature_Extremes_Map.psd)<br>[`IOAA_Plate_1c_Temperature_Extremes_Tmax_Overlay.psd`](IOAA/PSD/IOAA_Plate_1c_Temperature_Extremes_Tmax_Overlay.psd)<br>[`IOAA_Plate_1c_Temperature_Extremes_Tmin_Overlay.psd`](IOAA/PSD/IOAA_Plate_1c_Temperature_Extremes_Tmin_Overlay.psd) |
+| 3a | Pressure and winds: sea-level pressure and the ITCZ | [`ioaa_plate3a_pressure_itcz.png`](IOAA/Map/ioaa_plate3a_pressure_itcz.png) | [`ioaa_plate3a_jan_overlay.png`](IOAA/Overlay/ioaa_plate3a_jan_overlay.png) (January)<br>[`ioaa_plate3a_jul_overlay.png`](IOAA/Overlay/ioaa_plate3a_jul_overlay.png) (July) | [`IOAA_Plate_3a_Pressure_ITCZ_Map.psd`](IOAA/PSD/IOAA_Plate_3a_Pressure_ITCZ_Map.psd)<br>[`IOAA_Plate_3a_Pressure_ITCZ_Jan_Overlay.psd`](IOAA/PSD/IOAA_Plate_3a_Pressure_ITCZ_Jan_Overlay.psd)<br>[`IOAA_Plate_3a_Pressure_ITCZ_Jul_Overlay.psd`](IOAA/PSD/IOAA_Plate_3a_Pressure_ITCZ_Jul_Overlay.psd) |
 
-Plates 1a–1c form the complete temperature set.
+Plates 1a–1c form the complete temperature set. Plate 3a opens the pressure and winds set (3b and 3c in preparation).
 
 ## Technical specifications
 
