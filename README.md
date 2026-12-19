@@ -9,7 +9,7 @@ Ionian Oceanic and Atmospheric Administration (IOAA)
 
 [![License: CC BY-NC-ND 4.0](https://img.shields.io/badge/License-CC%20BY--NC--ND%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc-nd/4.0/)
 ![IGS sheets](https://img.shields.io/badge/IGS%20sheets-17-1f4e79.svg)
-![IOAA plates](https://img.shields.io/badge/IOAA%20plates-7-0b6e99.svg)
+![IOAA plates](https://img.shields.io/badge/IOAA%20plates-8-0b6e99.svg)
 
 </div>
 
@@ -98,8 +98,9 @@ identified resources and reserves by nation, calibrated to Earth totals.
 | 3b | Pressure and winds: surface winds | [`ioaa_plate3b_surface_winds.png`](IOAA/Map/ioaa_plate3b_surface_winds.png) | [`ioaa_plate3b_jan_overlay.png`](IOAA/Overlay/ioaa_plate3b_jan_overlay.png) (January)<br>[`ioaa_plate3b_jul_overlay.png`](IOAA/Overlay/ioaa_plate3b_jul_overlay.png) (July) | [`IOAA_Plate_3b_Surface_Winds_Map.psd`](IOAA/PSD/IOAA_Plate_3b_Surface_Winds_Map.psd)<br>[`IOAA_Plate_3b_Surface_Winds_Jan_Overlay.psd`](IOAA/PSD/IOAA_Plate_3b_Surface_Winds_Jan_Overlay.psd)<br>[`IOAA_Plate_3b_Surface_Winds_Jul_Overlay.psd`](IOAA/PSD/IOAA_Plate_3b_Surface_Winds_Jul_Overlay.psd) |
 | 3c | Pressure and winds: upper atmosphere and wind energy | [`ioaa_plate3c_upper_wind_energy.png`](IOAA/Map/ioaa_plate3c_upper_wind_energy.png) | [`ioaa_plate3c_jan_overlay.png`](IOAA/Overlay/ioaa_plate3c_jan_overlay.png) (250 hPa, January)<br>[`ioaa_plate3c_jul_overlay.png`](IOAA/Overlay/ioaa_plate3c_jul_overlay.png) (250 hPa, July)<br>[`ioaa_plate3c_wind100_overlay.png`](IOAA/Overlay/ioaa_plate3c_wind100_overlay.png) (wind at 100 m) | [`IOAA_Plate_3c_Upper_Wind_Energy_Map.psd`](IOAA/PSD/IOAA_Plate_3c_Upper_Wind_Energy_Map.psd)<br>[`IOAA_Plate_3c_Upper_Wind_Energy_Jan_Overlay.psd`](IOAA/PSD/IOAA_Plate_3c_Upper_Wind_Energy_Jan_Overlay.psd)<br>[`IOAA_Plate_3c_Upper_Wind_Energy_Jul_Overlay.psd`](IOAA/PSD/IOAA_Plate_3c_Upper_Wind_Energy_Jul_Overlay.psd)<br>[`IOAA_Plate_3c_Upper_Wind_Energy_Wind100_Overlay.psd`](IOAA/PSD/IOAA_Plate_3c_Upper_Wind_Energy_Wind100_Overlay.psd) |
 | 4a | Sea temperature: sea surface temperature | [`ioaa_plate4a_sst.png`](IOAA/Map/ioaa_plate4a_sst.png) | [`ioaa_plate4a_ann_overlay.png`](IOAA/Overlay/ioaa_plate4a_ann_overlay.png) (annual)<br>[`ioaa_plate4a_feb_overlay.png`](IOAA/Overlay/ioaa_plate4a_feb_overlay.png) (February)<br>[`ioaa_plate4a_aug_overlay.png`](IOAA/Overlay/ioaa_plate4a_aug_overlay.png) (August)<br>[`ioaa_plate4a_anom_overlay.png`](IOAA/Overlay/ioaa_plate4a_anom_overlay.png) (anomaly and currents) | [`IOAA_Plate_4a_SST_Map.psd`](IOAA/PSD/IOAA_Plate_4a_SST_Map.psd)<br>[`IOAA_Plate_4a_SST_Ann_Overlay.psd`](IOAA/PSD/IOAA_Plate_4a_SST_Ann_Overlay.psd)<br>[`IOAA_Plate_4a_SST_Feb_Overlay.psd`](IOAA/PSD/IOAA_Plate_4a_SST_Feb_Overlay.psd)<br>[`IOAA_Plate_4a_SST_Aug_Overlay.psd`](IOAA/PSD/IOAA_Plate_4a_SST_Aug_Overlay.psd)<br>[`IOAA_Plate_4a_SST_Anom_Overlay.psd`](IOAA/PSD/IOAA_Plate_4a_SST_Anom_Overlay.psd) |
+| 4b | Sea temperature: currents, gyres and upwelling | [`ioaa_plate4b_currents.png`](IOAA/Map/ioaa_plate4b_currents.png) | [`ioaa_plate4b_currents_overlay.png`](IOAA/Overlay/ioaa_plate4b_currents_overlay.png) (currents and gyres)<br>[`ioaa_plate4b_upwelling_overlay.png`](IOAA/Overlay/ioaa_plate4b_upwelling_overlay.png) (upwelling and fronts) | [`IOAA_Plate_4b_Currents_Map.psd`](IOAA/PSD/IOAA_Plate_4b_Currents_Map.psd)<br>[`IOAA_Plate_4b_Currents_Currents_Overlay.psd`](IOAA/PSD/IOAA_Plate_4b_Currents_Currents_Overlay.psd)<br>[`IOAA_Plate_4b_Currents_Upwelling_Overlay.psd`](IOAA/PSD/IOAA_Plate_4b_Currents_Upwelling_Overlay.psd) |
 
-Plates 1a–1c form the complete temperature set. Plates 3a–3c form the complete pressure and winds set. Plate 4a opens the sea temperature and currents set (4b and 4c in preparation).
+Plates 1a–1c form the complete temperature set. Plates 3a–3c form the complete pressure and winds set. Plates 4a and 4b belong to the sea temperature and currents set (4c in preparation).
 
 ## Technical specifications
 
