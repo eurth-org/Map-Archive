@@ -52,7 +52,8 @@ Map-Archive/
 │   └── PSD/        Layered sheets and overlays (PSD)
 ├── IOAA/
 │   ├── Map/        Climate Atlas plates (PNG)
-│   └── Overlay/    Transparent overlays (PNG)
+│   ├── Overlay/    Transparent overlays (PNG)
+│   └── PSD/        Layered plates and overlays (PSD)
 ├── LICENSE
 └── README.md
 ```
@@ -88,10 +89,10 @@ identified resources and reserves by nation, calibrated to Earth totals.
 
 *Climate Atlas of Eurth*, Department of Environment. Normals 1991–2020.
 
-| Plate | Title | Map | Overlays |
-|---|---|---|---|
-| 1a | Temperature: annual mean and annual range | [`ioaa_plate1a_temperature_annual.png`](IOAA/Map/ioaa_plate1a_temperature_annual.png) | [`ioaa_plate1a_ann_overlay.png`](IOAA/Overlay/ioaa_plate1a_ann_overlay.png) (annual mean)<br>[`ioaa_plate1a_range_overlay.png`](IOAA/Overlay/ioaa_plate1a_range_overlay.png) (annual range) |
-| 1b | Temperature: January and July | [`ioaa_plate1b_temperature_jan_jul.png`](IOAA/Map/ioaa_plate1b_temperature_jan_jul.png) | [`ioaa_plate1b_jan_overlay.png`](IOAA/Overlay/ioaa_plate1b_jan_overlay.png) (January)<br>[`ioaa_plate1b_jul_overlay.png`](IOAA/Overlay/ioaa_plate1b_jul_overlay.png) (July) |
+| Plate | Title | Map | Overlays | PSD (plate, overlays) |
+|---|---|---|---|---|
+| 1a | Temperature: annual mean and annual range | [`ioaa_plate1a_temperature_annual.png`](IOAA/Map/ioaa_plate1a_temperature_annual.png) | [`ioaa_plate1a_ann_overlay.png`](IOAA/Overlay/ioaa_plate1a_ann_overlay.png) (annual mean)<br>[`ioaa_plate1a_range_overlay.png`](IOAA/Overlay/ioaa_plate1a_range_overlay.png) (annual range) | [`IOAA_Plate_1a_Temperature_Annual_Map.psd`](IOAA/PSD/IOAA_Plate_1a_Temperature_Annual_Map.psd)<br>[`IOAA_Plate_1a_Temperature_Annual_Ann_Overlay.psd`](IOAA/PSD/IOAA_Plate_1a_Temperature_Annual_Ann_Overlay.psd)<br>[`IOAA_Plate_1a_Temperature_Annual_Range_Overlay.psd`](IOAA/PSD/IOAA_Plate_1a_Temperature_Annual_Range_Overlay.psd) |
+| 1b | Temperature: January and July | [`ioaa_plate1b_temperature_jan_jul.png`](IOAA/Map/ioaa_plate1b_temperature_jan_jul.png) | [`ioaa_plate1b_jan_overlay.png`](IOAA/Overlay/ioaa_plate1b_jan_overlay.png) (January)<br>[`ioaa_plate1b_jul_overlay.png`](IOAA/Overlay/ioaa_plate1b_jul_overlay.png) (July) | [`IOAA_Plate_1b_Temperature_Jan_Jul_Map.psd`](IOAA/PSD/IOAA_Plate_1b_Temperature_Jan_Jul_Map.psd)<br>[`IOAA_Plate_1b_Temperature_Jan_Jul_Jan_Overlay.psd`](IOAA/PSD/IOAA_Plate_1b_Temperature_Jan_Jul_Jan_Overlay.psd)<br>[`IOAA_Plate_1b_Temperature_Jan_Jul_Jul_Overlay.psd`](IOAA/PSD/IOAA_Plate_1b_Temperature_Jan_Jul_Jul_Overlay.psd) |
 
 Plate 1c (extremes) is in preparation.
 
@@ -103,7 +104,7 @@ Plate 1c (extremes) is in preparation.
 | Map sheets | 4800 × 3400 px (24 × 17 in at 200 dpi), PNG |
 | Overlays | 8000 × 4000 px, PNG with transparency, origin at 180° W, 90° N |
 | Overlay resolution | 0.045° per pixel, about 5 km at the equator |
-| PSD files | RGB, 8 bit, named layers; `*_Map_IGS.psd` (sheet), `*_Overlay.psd` (overlay) |
+| PSD files | RGB, 8 bit, named layers in groups; IGS: `*_Map_IGS.psd` (sheet), `*_Overlay.psd` (overlay); IOAA: `IOAA_Plate_*_Map.psd` (plate), `IOAA_Plate_*_*_Overlay.psd` (overlays) |
 | Language | English |
 
 ## Using the overlays
