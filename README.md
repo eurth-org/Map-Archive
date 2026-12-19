@@ -1,21 +1,144 @@
-# Map-Archive
+<div align="center">
 
-Published maps of Eurth.
+# Eurth Map Archive
 
-| Folder | Contents |
+**The official map archive of the planet Eurth**
+
+Geological and geophysical map sheets of the Ionian Geological Survey (IGS) and climate plates of the
+Ionian Oceanic and Atmospheric Administration (IOAA)
+
+[![License: CC BY-NC-ND 4.0](https://img.shields.io/badge/License-CC%20BY--NC--ND%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc-nd/4.0/)
+![IGS sheets](https://img.shields.io/badge/IGS%20sheets-17-1f4e79.svg)
+![IOAA plates](https://img.shields.io/badge/IOAA%20plates-1-0b6e99.svg)
+
+</div>
+
+---
+
+## Contents
+
+- [About](#about)
+- [Repository structure](#repository-structure)
+- [Ionian Geological Survey (IGS)](#ionian-geological-survey-igs)
+- [Ionian Oceanic and Atmospheric Administration (IOAA)](#ionian-oceanic-and-atmospheric-administration-ioaa)
+- [Technical specifications](#technical-specifications)
+- [Using the overlays](#using-the-overlays)
+- [Source code and data](#source-code-and-data)
+- [How to cite](#how-to-cite)
+- [License](#license)
+
+## About
+
+This repository holds the published, print-ready editions of the thematic maps of Eurth. Each map
+is issued in three forms:
+
+| Form | Purpose |
 |---|---|
-| `IGS/Mappe` | Ionian Geological Survey map sheets (PNG, 4800 × 3400) |
-| `IGS/Overlay` | Transparent overlays for the political map (PNG, 8000 × 4000) |
-| `IGS/PSD` | Layered Photoshop files: `*_Map_IGS.psd` (sheet) and `*_Overlay.psd` (overlay) |
-| `IOAA/Mappe` | IOAA Climate Atlas of Eurth plates (PNG) |
-| `IOAA/Overlay` | Transparent overlays of the IOAA plates (PNG, 8000 × 4000) |
+| **Map** | The complete sheet, in the style of a national survey publication: main map, explanation, tables and title block. |
+| **Overlay** | The map content alone, on a transparent background, registered to the Eurth base map so it can be laid over the political map. |
+| **PSD** | Layered Photoshop files of the sheet and of the overlay, for editing and for switching single layers on and off. |
 
-IGS sheets: tectonic (relief and flat), volcanic activity, geologic, geologic provinces,
-crustal thickness, heat flow, sediment thickness, magnetic anomaly, gravity anomaly,
-ocean-floor age, seismic hazard, tsunami hazard, mineral resources (SIM 2026–13),
-oil and gas (SIM 2026–14a), coal, uranium and thorium (SIM 2026–14b),
-geothermal resources (SIM 2026–15), hydrogeology (SIM 2026–16).
+The maps are derived from physically based models (plate kinematics, heat flow, energy balance,
+resource models calibrated to the Earth) and from the lore of the Eurth community. They are
+fictional; any resemblance to the Earth is by design of the models.
 
-IOAA plates: Plate 1a, temperature — annual mean and annual range.
+## Repository structure
 
-Source scripts and data: [eurth-org/eurth-geoscience](https://github.com/eurth-org/eurth-geoscience).
+```
+Map-Archive/
+├── IGS/
+│   ├── Map/        Map sheets (PNG)
+│   ├── Overlay/    Transparent overlays (PNG)
+│   └── PSD/        Layered sheets and overlays (PSD)
+├── IOAA/
+│   ├── Map/        Climate Atlas plates (PNG)
+│   └── Overlay/    Transparent overlays (PNG)
+├── LICENSE
+└── README.md
+```
+
+## Ionian Geological Survey (IGS)
+
+Scientific Investigations Map (SIM) series, 2026.
+
+| Sheet | Title | Map | Overlay | PSD (sheet, overlay) |
+|---|---|---|---|---|
+| SIM 2026–1 | Tectonic Map of Eurth | [`igs_tectonic_map_eurth.png`](IGS/Map/igs_tectonic_map_eurth.png)<br>[`igs_tectonic_map_eurth_flat.png`](IGS/Map/igs_tectonic_map_eurth_flat.png) | [`eurth_tectonic_overlay.png`](IGS/Overlay/eurth_tectonic_overlay.png) | [`Eurth_Tectonic_Map_IGS_Relief_Flat.psd`](IGS/PSD/Eurth_Tectonic_Map_IGS_Relief_Flat.psd)<br>[`Eurth_Tectonic_Overlay.psd`](IGS/PSD/Eurth_Tectonic_Overlay.psd) |
+| SIM 2026–2 | Volcanic Activity Map of Eurth | [`igs_volcanic_activity_map_eurth.png`](IGS/Map/igs_volcanic_activity_map_eurth.png) | [`eurth_volcanic_overlay.png`](IGS/Overlay/eurth_volcanic_overlay.png) | [`Eurth_Volcanic_Activity_Map_IGS.psd`](IGS/PSD/Eurth_Volcanic_Activity_Map_IGS.psd)<br>[`Eurth_Volcanic_Overlay.psd`](IGS/PSD/Eurth_Volcanic_Overlay.psd) |
+| SIM 2026–3 | Heat Flow Map of Eurth | [`igs_heat_flow_map_eurth.png`](IGS/Map/igs_heat_flow_map_eurth.png) | [`eurth_heat_flow_overlay.png`](IGS/Overlay/eurth_heat_flow_overlay.png) | [`Eurth_Heat_Flow_Map_IGS.psd`](IGS/PSD/Eurth_Heat_Flow_Map_IGS.psd)<br>[`Eurth_Heat_Flow_Overlay.psd`](IGS/PSD/Eurth_Heat_Flow_Overlay.psd) |
+| SIM 2026–4 | Seismicity and Seismic Hazard Map of Eurth | [`igs_seismic_hazard_map_eurth.png`](IGS/Map/igs_seismic_hazard_map_eurth.png) | [`eurth_seismic_hazard_overlay.png`](IGS/Overlay/eurth_seismic_hazard_overlay.png) | [`Eurth_Seismic_Hazard_Map_IGS.psd`](IGS/PSD/Eurth_Seismic_Hazard_Map_IGS.psd)<br>[`Eurth_Seismic_Hazard_Overlay.psd`](IGS/PSD/Eurth_Seismic_Hazard_Overlay.psd) |
+| SIM 2026–5 | Age of the Ocean Floor of Eurth | [`igs_ocean_floor_age_map_eurth.png`](IGS/Map/igs_ocean_floor_age_map_eurth.png) | [`eurth_ocean_floor_age_overlay.png`](IGS/Overlay/eurth_ocean_floor_age_overlay.png) | [`Eurth_Ocean_Floor_Age_Map_IGS.psd`](IGS/PSD/Eurth_Ocean_Floor_Age_Map_IGS.psd)<br>[`Eurth_Ocean_Floor_Age_Overlay.psd`](IGS/PSD/Eurth_Ocean_Floor_Age_Overlay.psd) |
+| SIM 2026–6 | Magnetic Anomaly Map of Eurth | [`igs_magnetic_anomaly_map_eurth.png`](IGS/Map/igs_magnetic_anomaly_map_eurth.png) | [`eurth_magnetic_anomaly_overlay.png`](IGS/Overlay/eurth_magnetic_anomaly_overlay.png) | [`Eurth_Magnetic_Anomaly_Map_IGS.psd`](IGS/PSD/Eurth_Magnetic_Anomaly_Map_IGS.psd)<br>[`Eurth_Magnetic_Anomaly_Overlay.psd`](IGS/PSD/Eurth_Magnetic_Anomaly_Overlay.psd) |
+| SIM 2026–7 | Tsunami Hazard Map of Eurth | [`igs_tsunami_hazard_map_eurth.png`](IGS/Map/igs_tsunami_hazard_map_eurth.png) | [`eurth_tsunami_hazard_overlay.png`](IGS/Overlay/eurth_tsunami_hazard_overlay.png) | [`Eurth_Tsunami_Hazard_Map_IGS.psd`](IGS/PSD/Eurth_Tsunami_Hazard_Map_IGS.psd)<br>[`Eurth_Tsunami_Hazard_Overlay.psd`](IGS/PSD/Eurth_Tsunami_Hazard_Overlay.psd) |
+| SIM 2026–8 | Geologic Map of Eurth | [`igs_geologic_map_eurth.png`](IGS/Map/igs_geologic_map_eurth.png) | [`eurth_geologic_overlay.png`](IGS/Overlay/eurth_geologic_overlay.png) | [`Eurth_Geologic_Map_IGS.psd`](IGS/PSD/Eurth_Geologic_Map_IGS.psd)<br>[`Eurth_Geologic_Overlay.psd`](IGS/PSD/Eurth_Geologic_Overlay.psd) |
+| SIM 2026–9 | Geologic Provinces of Eurth | [`igs_geologic_provinces_eurth.png`](IGS/Map/igs_geologic_provinces_eurth.png) | [`eurth_geologic_provinces_overlay.png`](IGS/Overlay/eurth_geologic_provinces_overlay.png) | [`Eurth_Geologic_Provinces_Map_IGS.psd`](IGS/PSD/Eurth_Geologic_Provinces_Map_IGS.psd)<br>[`Eurth_Geologic_Provinces_Overlay.psd`](IGS/PSD/Eurth_Geologic_Provinces_Overlay.psd) |
+| SIM 2026–10 | Crustal Thickness of Eurth | [`igs_crustal_thickness_map_eurth.png`](IGS/Map/igs_crustal_thickness_map_eurth.png) | [`eurth_crustal_thickness_overlay.png`](IGS/Overlay/eurth_crustal_thickness_overlay.png) | [`Eurth_Crustal_Thickness_Map_IGS.psd`](IGS/PSD/Eurth_Crustal_Thickness_Map_IGS.psd)<br>[`Eurth_Crustal_Thickness_Overlay.psd`](IGS/PSD/Eurth_Crustal_Thickness_Overlay.psd) |
+| SIM 2026–11 | Gravity Anomalies of Eurth (free-air) | [`igs_gravity_anomaly_map_eurth.png`](IGS/Map/igs_gravity_anomaly_map_eurth.png) | [`eurth_gravity_anomaly_overlay.png`](IGS/Overlay/eurth_gravity_anomaly_overlay.png) | [`Eurth_Gravity_Anomaly_Map_IGS.psd`](IGS/PSD/Eurth_Gravity_Anomaly_Map_IGS.psd)<br>[`Eurth_Gravity_Anomaly_Overlay.psd`](IGS/PSD/Eurth_Gravity_Anomaly_Overlay.psd) |
+| SIM 2026–12 | Sediment Thickness of Eurth | [`igs_sediment_thickness_map_eurth.png`](IGS/Map/igs_sediment_thickness_map_eurth.png) | [`eurth_sediment_thickness_overlay.png`](IGS/Overlay/eurth_sediment_thickness_overlay.png) | [`Eurth_Sediment_Thickness_Map_IGS.psd`](IGS/PSD/Eurth_Sediment_Thickness_Map_IGS.psd)<br>[`Eurth_Sediment_Thickness_Overlay.psd`](IGS/PSD/Eurth_Sediment_Thickness_Overlay.psd) |
+| SIM 2026–13 | Mineral Resources of Eurth | [`igs_mineral_resources_map_eurth.png`](IGS/Map/igs_mineral_resources_map_eurth.png) | [`eurth_mineral_resources_overlay.png`](IGS/Overlay/eurth_mineral_resources_overlay.png) | [`Eurth_Mineral_Resources_Map_IGS.psd`](IGS/PSD/Eurth_Mineral_Resources_Map_IGS.psd)<br>[`Eurth_Mineral_Resources_Overlay.psd`](IGS/PSD/Eurth_Mineral_Resources_Overlay.psd) |
+| SIM 2026–14a | Oil and Gas of Eurth | [`igs_oil_gas_map_eurth.png`](IGS/Map/igs_oil_gas_map_eurth.png) | [`eurth_oil_gas_overlay.png`](IGS/Overlay/eurth_oil_gas_overlay.png) | [`Eurth_Oil_Gas_Map_IGS.psd`](IGS/PSD/Eurth_Oil_Gas_Map_IGS.psd)<br>[`Eurth_Oil_Gas_Overlay.psd`](IGS/PSD/Eurth_Oil_Gas_Overlay.psd) |
+| SIM 2026–14b | Coal, Uranium and Thorium of Eurth | [`igs_coal_uranium_map_eurth.png`](IGS/Map/igs_coal_uranium_map_eurth.png) | [`eurth_coal_uranium_overlay.png`](IGS/Overlay/eurth_coal_uranium_overlay.png) | [`Eurth_Coal_Uranium_Map_IGS.psd`](IGS/PSD/Eurth_Coal_Uranium_Map_IGS.psd)<br>[`Eurth_Coal_Uranium_Overlay.psd`](IGS/PSD/Eurth_Coal_Uranium_Overlay.psd) |
+| SIM 2026–15 | Geothermal Resources of Eurth | [`igs_geothermal_map_eurth.png`](IGS/Map/igs_geothermal_map_eurth.png) | [`eurth_geothermal_overlay.png`](IGS/Overlay/eurth_geothermal_overlay.png) | [`Eurth_Geothermal_Map_IGS.psd`](IGS/PSD/Eurth_Geothermal_Map_IGS.psd)<br>[`Eurth_Geothermal_Overlay.psd`](IGS/PSD/Eurth_Geothermal_Overlay.psd) |
+| SIM 2026–16 | Hydrogeological Map of Eurth | [`igs_hydrogeology_map_eurth.png`](IGS/Map/igs_hydrogeology_map_eurth.png) | [`eurth_hydrogeology_overlay.png`](IGS/Overlay/eurth_hydrogeology_overlay.png) | [`Eurth_Hydrogeology_Map_IGS.psd`](IGS/PSD/Eurth_Hydrogeology_Map_IGS.psd)<br>[`Eurth_Hydrogeology_Overlay.psd`](IGS/PSD/Eurth_Hydrogeology_Overlay.psd) |
+
+SIM 2026–1 is issued with shaded relief and in a flat edition. Sheets 2026–13 to 2026–16 show
+identified resources and reserves by nation, calibrated to Earth totals.
+
+## Ionian Oceanic and Atmospheric Administration (IOAA)
+
+*Climate Atlas of Eurth*, Department of Environment. Normals 1991–2020.
+
+| Plate | Title | Map | Overlays |
+|---|---|---|---|
+| 1a | Temperature: annual mean and annual range | [`ioaa_plate1a_temperature_annual.png`](IOAA/Map/ioaa_plate1a_temperature_annual.png) | [`ioaa_plate1a_ann_overlay.png`](IOAA/Overlay/ioaa_plate1a_ann_overlay.png) (annual mean)<br>[`ioaa_plate1a_range_overlay.png`](IOAA/Overlay/ioaa_plate1a_range_overlay.png) (annual range) |
+
+Plates 1b (January and July) and 1c (extremes) are in preparation.
+
+## Technical specifications
+
+| Item | Specification |
+|---|---|
+| Projection | Equirectangular (plate carrée); sphere of radius 6 371 km |
+| Map sheets | 4800 × 3400 px (24 × 17 in at 200 dpi), PNG |
+| Overlays | 8000 × 4000 px, PNG with transparency, origin at 180° W, 90° N |
+| Overlay resolution | 0.045° per pixel, about 5 km at the equator |
+| PSD files | RGB, 8 bit, named layers; `*_Map_IGS.psd` (sheet), `*_Overlay.psd` (overlay) |
+| Language | English |
+
+## Using the overlays
+
+The overlays share the pixel grid of the Eurth base map (8000 × 4000). To use one, place it as a
+new layer above the political map with its top-left corner at (0, 0); no scaling or reprojection is
+needed. Overlays are drawn at about 70 % opacity; layer opacity can be changed freely. The PSD
+overlays keep each element (colour fill, isolines, symbols, labels, coastlines) on its own layer.
+
+## Source code and data
+
+The models, scripts and data that produce these maps are in
+[**eurth-org/eurth-geoscience**](https://github.com/eurth-org/eurth-geoscience), which also documents
+methods, calibration and lore additions. Every map in this archive can be regenerated there with
+`python3 tools/run.py <pipeline>`.
+
+## How to cite
+
+> Ionian Geological Survey, 2026, *Geologic Map of Eurth*: IGS Scientific Investigations Map 2026–8.
+> Map © Vogels & Ionio (Ulisse Wolf), CC BY-NC-ND 4.0.
+
+> Ionian Oceanic and Atmospheric Administration, 2026, *Climate Atlas of Eurth*, Plate 1a,
+> Temperature: annual mean and annual range. Map © Vogels & Ionio (Ulisse Wolf), CC BY-NC-ND 4.0.
+
+## License
+
+<a href="https://creativecommons.org/licenses/by-nc-nd/4.0/"><img src="https://licensebuttons.net/l/by-nc-nd/4.0/88x31.png" alt="CC BY-NC-ND 4.0" align="right"></a>
+
+All maps in this repository are © Vogels & Ionio (Ulisse Wolf) and are licensed under the
+[Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License](https://creativecommons.org/licenses/by-nc-nd/4.0/)
+(CC BY-NC-ND 4.0). The full legal text is in [`LICENSE`](LICENSE).
+
+You may copy and redistribute the maps in any medium or format, under these terms:
+
+- **Attribution**: give appropriate credit, link to the license and indicate whether changes were made.
+- **NonCommercial**: do not use the material for commercial purposes.
+- **NoDerivatives**: if you remix, transform or build upon the material, you may not distribute the modified material.
+
+For uses beyond the license, contact the copyright holders.
