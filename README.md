@@ -9,7 +9,7 @@ Ionian Oceanic and Atmospheric Administration (IOAA)
 
 [![License: CC BY-NC-ND 4.0](https://img.shields.io/badge/License-CC%20BY--NC--ND%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc-nd/4.0/)
 ![IGS sheets](https://img.shields.io/badge/IGS%20sheets-17-1f4e79.svg)
-![IOAA plates](https://img.shields.io/badge/IOAA%20plates-5-0b6e99.svg)
+![IOAA plates](https://img.shields.io/badge/IOAA%20plates-6-0b6e99.svg)
 
 </div>
 
@@ -96,8 +96,9 @@ identified resources and reserves by nation, calibrated to Earth totals.
 | 1c | Temperature: extremes | [`ioaa_plate1c_temperature_extremes.png`](IOAA/Map/ioaa_plate1c_temperature_extremes.png) | [`ioaa_plate1c_tmax_overlay.png`](IOAA/Overlay/ioaa_plate1c_tmax_overlay.png) (mean daily maximum, warmest month)<br>[`ioaa_plate1c_tmin_overlay.png`](IOAA/Overlay/ioaa_plate1c_tmin_overlay.png) (mean daily minimum, coldest month) | [`IOAA_Plate_1c_Temperature_Extremes_Map.psd`](IOAA/PSD/IOAA_Plate_1c_Temperature_Extremes_Map.psd)<br>[`IOAA_Plate_1c_Temperature_Extremes_Tmax_Overlay.psd`](IOAA/PSD/IOAA_Plate_1c_Temperature_Extremes_Tmax_Overlay.psd)<br>[`IOAA_Plate_1c_Temperature_Extremes_Tmin_Overlay.psd`](IOAA/PSD/IOAA_Plate_1c_Temperature_Extremes_Tmin_Overlay.psd) |
 | 3a | Pressure and winds: sea-level pressure and the ITCZ | [`ioaa_plate3a_pressure_itcz.png`](IOAA/Map/ioaa_plate3a_pressure_itcz.png) | [`ioaa_plate3a_jan_overlay.png`](IOAA/Overlay/ioaa_plate3a_jan_overlay.png) (January)<br>[`ioaa_plate3a_jul_overlay.png`](IOAA/Overlay/ioaa_plate3a_jul_overlay.png) (July) | [`IOAA_Plate_3a_Pressure_ITCZ_Map.psd`](IOAA/PSD/IOAA_Plate_3a_Pressure_ITCZ_Map.psd)<br>[`IOAA_Plate_3a_Pressure_ITCZ_Jan_Overlay.psd`](IOAA/PSD/IOAA_Plate_3a_Pressure_ITCZ_Jan_Overlay.psd)<br>[`IOAA_Plate_3a_Pressure_ITCZ_Jul_Overlay.psd`](IOAA/PSD/IOAA_Plate_3a_Pressure_ITCZ_Jul_Overlay.psd) |
 | 3b | Pressure and winds: surface winds | [`ioaa_plate3b_surface_winds.png`](IOAA/Map/ioaa_plate3b_surface_winds.png) | [`ioaa_plate3b_jan_overlay.png`](IOAA/Overlay/ioaa_plate3b_jan_overlay.png) (January)<br>[`ioaa_plate3b_jul_overlay.png`](IOAA/Overlay/ioaa_plate3b_jul_overlay.png) (July) | [`IOAA_Plate_3b_Surface_Winds_Map.psd`](IOAA/PSD/IOAA_Plate_3b_Surface_Winds_Map.psd)<br>[`IOAA_Plate_3b_Surface_Winds_Jan_Overlay.psd`](IOAA/PSD/IOAA_Plate_3b_Surface_Winds_Jan_Overlay.psd)<br>[`IOAA_Plate_3b_Surface_Winds_Jul_Overlay.psd`](IOAA/PSD/IOAA_Plate_3b_Surface_Winds_Jul_Overlay.psd) |
+| 3c | Pressure and winds: upper atmosphere and wind energy | [`ioaa_plate3c_upper_wind_energy.png`](IOAA/Map/ioaa_plate3c_upper_wind_energy.png) | [`ioaa_plate3c_jan_overlay.png`](IOAA/Overlay/ioaa_plate3c_jan_overlay.png) (250 hPa, January)<br>[`ioaa_plate3c_jul_overlay.png`](IOAA/Overlay/ioaa_plate3c_jul_overlay.png) (250 hPa, July)<br>[`ioaa_plate3c_wind100_overlay.png`](IOAA/Overlay/ioaa_plate3c_wind100_overlay.png) (wind at 100 m) | [`IOAA_Plate_3c_Upper_Wind_Energy_Map.psd`](IOAA/PSD/IOAA_Plate_3c_Upper_Wind_Energy_Map.psd)<br>[`IOAA_Plate_3c_Upper_Wind_Energy_Jan_Overlay.psd`](IOAA/PSD/IOAA_Plate_3c_Upper_Wind_Energy_Jan_Overlay.psd)<br>[`IOAA_Plate_3c_Upper_Wind_Energy_Jul_Overlay.psd`](IOAA/PSD/IOAA_Plate_3c_Upper_Wind_Energy_Jul_Overlay.psd)<br>[`IOAA_Plate_3c_Upper_Wind_Energy_Wind100_Overlay.psd`](IOAA/PSD/IOAA_Plate_3c_Upper_Wind_Energy_Wind100_Overlay.psd) |
 
-Plates 1a–1c form the complete temperature set. Plates 3a and 3b belong to the pressure and winds set (3c in preparation).
+Plates 1a–1c form the complete temperature set. Plates 3a–3c form the complete pressure and winds set.
 
 ## Technical specifications
 
