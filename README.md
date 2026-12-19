@@ -4,12 +4,13 @@
 
 **The official map archive of the planet Eurth**
 
-Geological and geophysical map sheets of the Ionian Geological Survey (IGS) and climate plates of the
-Ionian Oceanic and Atmospheric Administration (IOAA)
+Geological and geophysical map sheets of the Ionian Geological Survey (IGS), climate plates of the
+Ionian Oceanic and Atmospheric Administration (IOAA) and the reference maps of Eurth
 
 [![License: CC BY-NC-ND 4.0](https://img.shields.io/badge/License-CC%20BY--NC--ND%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc-nd/4.0/)
 ![IGS sheets](https://img.shields.io/badge/IGS%20sheets-17-1f4e79.svg)
 ![IOAA plates](https://img.shields.io/badge/IOAA%20plates-13-0b6e99.svg)
+![Eurth maps](https://img.shields.io/badge/Eurth%20maps-1-2e7d32.svg)
 
 </div>
 
@@ -21,6 +22,7 @@ Ionian Oceanic and Atmospheric Administration (IOAA)
 - [Repository structure](#repository-structure)
 - [Ionian Geological Survey (IGS)](#ionian-geological-survey-igs)
 - [Ionian Oceanic and Atmospheric Administration (IOAA)](#ionian-oceanic-and-atmospheric-administration-ioaa)
+- [Eurth reference maps](#eurth-reference-maps)
 - [Technical specifications](#technical-specifications)
 - [Using the overlays](#using-the-overlays)
 - [Source code and data](#source-code-and-data)
@@ -54,6 +56,10 @@ Map-Archive/
 │   ├── Map/        Climate Atlas plates (PNG)
 │   ├── Overlay/    Transparent overlays (PNG)
 │   └── PSD/        Layered plates and overlays (PSD)
+├── Eurth/
+│   ├── Map/        Reference maps of Eurth (PNG)
+│   ├── Overlay/    Transparent overlays (PNG)
+│   └── PSD/        Layered maps and overlays (PSD)
 ├── LICENSE
 └── README.md
 ```
@@ -107,6 +113,21 @@ identified resources and reserves by nation, calibrated to Earth totals.
 
 Plates 1a–1c form the complete temperature set. Plates 2a–2c form the complete precipitation set. Plates 3a–3c form the complete pressure and winds set. Plates 4a–4c form the complete sea temperature and currents set. Plate 5a opens the climate classification set (5b in preparation).
 
+## Eurth reference maps
+
+Maps of the Alemi Cartographic Society (O'polis, Orioni), the reference maps of the Eurth project
+([eurth.org](https://eurth.org/)) on which the surveys' sheets and plates build.
+
+| Map | Title | Map | Overlay | PSD (map, overlay) |
+|---|---|---|---|---|
+| Köppen 19-12-2026 | Köppen–Geiger Climate Map of Eurth | [`EurthKoppenMap_19122026.png`](Eurth/Map/EurthKoppenMap_19122026.png) | [`EurthKoppen_overlay_19122026.png`](Eurth/Overlay/EurthKoppen_overlay_19122026.png) | [`EurthKoppenMap_19122026.psd`](Eurth/PSD/EurthKoppenMap_19122026.psd)<br>[`EurthKoppen_overlay_19122026.psd`](Eurth/PSD/EurthKoppen_overlay_19122026.psd) |
+
+The Köppen–Geiger map of 19 December 2026 is the classification of record of IOAA Plate 5a. It revises the
+edition of 14 December 2026: specks inside other classes take the surrounding class, and about 0.8 % of the
+land, where the earlier map asked for more than relief and latitude allow (extreme-cold plateaus, continental
+classes on subtropical coasts, warm classes on high mountains), takes the class of the IOAA normals 1991–2020.
+The PSD has one layer per class, in groups A–E.
+
 ## Technical specifications
 
 | Item | Specification |
@@ -115,7 +136,8 @@ Plates 1a–1c form the complete temperature set. Plates 2a–2c form the comple
 | Map sheets | 4800 × 3400 px (24 × 17 in at 200 dpi), PNG |
 | Overlays | 8000 × 4000 px, PNG with transparency, origin at 180° W, 90° N |
 | Overlay resolution | 0.045° per pixel, about 5 km at the equator |
-| PSD files | RGB, 8 bit, named layers in groups; IGS: `*_Map_IGS.psd` (sheet), `*_Overlay.psd` (overlay); IOAA: `IOAA_Plate_*_Map.psd` (plate), `IOAA_Plate_*_*_Overlay.psd` (overlays) |
+| PSD files | RGB, 8 bit, named layers in groups; IGS: `*_Map_IGS.psd` (sheet), `*_Overlay.psd` (overlay); IOAA: `IOAA_Plate_*_Map.psd` (plate), `IOAA_Plate_*_*_Overlay.psd` (overlays); Eurth: `EurthKoppenMap_*.psd` (map), `EurthKoppen_overlay_*.psd` (overlay) |
+| Eurth reference maps | 8000 × 4000 px, same grid as the overlays |
 | Language | English |
 
 ## Using the overlays
@@ -139,6 +161,9 @@ methods, calibration and lore additions. Every map in this archive can be regene
 
 > Ionian Oceanic and Atmospheric Administration, 2026, *Climate Atlas of Eurth*, Plate 1a,
 > Temperature: annual mean and annual range. Map © Vogels & Ionio (Ulisse Wolf), CC BY-NC-ND 4.0.
+
+> Alemi Cartographic Society, 2026, *Köppen–Geiger Climate Map of Eurth*, edition of 19 December 2026.
+> Map © Vogels & Ionio (Ulisse Wolf), CC BY-NC-ND 4.0.
 
 ## License
 
