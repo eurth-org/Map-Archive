@@ -60,6 +60,8 @@ Map-Archive/
 │   ├── Map/        Reference maps of Eurth (PNG)
 │   ├── Overlay/    Transparent overlays (PNG)
 │   └── PSD/        Layered maps and overlays (PSD)
+├── docs/
+│   └── earth_scientific_sources.md   Earth publications behind the maps' citations
 ├── LICENSE
 └── README.md
 ```
@@ -184,6 +186,9 @@ methods, calibration and lore additions. Every map in this archive can be regene
 
 > Alemi Cartographic Society, 2026, *Köppen–Geiger Climate Map of Eurth*, edition of 19 December 2026.
 > Map © Vogels & Ionio (Ulisse Wolf), CC BY-NC-ND 4.0.
+
+The references printed on the maps are in their Ionian form. The real (Earth) publications behind them are listed in
+[`docs/earth_scientific_sources.md`](docs/earth_scientific_sources.md).
 
 ## License
 
