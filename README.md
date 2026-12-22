@@ -162,13 +162,15 @@ Maps of the Alemi Cartographic Society (O'polis, Orioni), the reference maps of 
 
 | Map | Title | Map | Overlay | PSD (map, overlay) |
 |---|---|---|---|---|
-| Köppen 19-12-2026 | Köppen–Geiger Climate Map of Eurth | [`EurthKoppenMap_19122026.png`](Eurth/Map/EurthKoppenMap_19122026.png) | [`EurthKoppen_overlay_19122026.png`](Eurth/Overlay/EurthKoppen_overlay_19122026.png) | [`EurthKoppenMap_19122026.psd`](Eurth/PSD/EurthKoppenMap_19122026.psd)<br>[`EurthKoppen_overlay_19122026.psd`](Eurth/PSD/EurthKoppen_overlay_19122026.psd) |
+| Köppen 23-12-2026 | Köppen–Geiger Climate Map of Eurth | [`EurthKoppenMap_23122026.png`](Eurth/Map/EurthKoppenMap_23122026.png) | [`EurthKoppen_overlay_23122026.png`](Eurth/Overlay/EurthKoppen_overlay_23122026.png) | [`EurthKoppenMap_23122026.psd`](Eurth/PSD/EurthKoppenMap_23122026.psd)<br>[`EurthKoppen_overlay_23122026.psd`](Eurth/PSD/EurthKoppen_overlay_23122026.psd) |
 
-The Köppen–Geiger map of 19 December 2026 is the classification of record of IOAA Plate 5a. It revises the
-edition of 14 December 2026: specks inside other classes take the surrounding class, and about 0.8 % of the
-land, where the earlier map asked for more than relief and latitude allow (extreme-cold plateaus, continental
-classes on subtropical coasts, warm classes on high mountains), takes the class of the IOAA normals 1991–2020.
-The PSD has one layer per class, in groups A–E.
+The Köppen–Geiger map of 23 December 2026 is the classification of record of IOAA Plate 5a. It revises the
+edition of 19 December 2026 (itself a revision of that of 14 December): about 6.4 million km² (5.7 % of the land)
+take the class that relief and latitude call for, along smooth limits instead of straight lines of latitude (the
+Cfb/Cfc limit, the tree line, the dry-summer limit in mountains, continental climates in the subtropics, tropical
+climates too far poleward, Mediterranean climates near the equator, forest climates on coasts facing year-round ice,
+hot deserts on high plateaus). Tavok and the nations of the players are not changed. The PSD has one layer per
+class, in groups A–E.
 
 ## Technical specifications
 
@@ -204,7 +206,7 @@ methods, calibration and lore additions. Every map in this archive can be regene
 > Ionian Oceanic and Atmospheric Administration, 2026, *Climate Atlas of Eurth*, Plate 1a,
 > Temperature: annual mean and annual range. Map © Vogels & Ionio (Ulisse Wolf), CC BY-NC-ND 4.0.
 
-> Alemi Cartographic Society, 2026, *Köppen–Geiger Climate Map of Eurth*, edition of 19 December 2026.
+> Alemi Cartographic Society, 2026, *Köppen–Geiger Climate Map of Eurth*, edition of 23 December 2026.
 > Map © Vogels & Ionio (Ulisse Wolf), CC BY-NC-ND 4.0.
 
 The references printed on the maps are in their Ionian form. The real (Earth) publications behind them are listed in
