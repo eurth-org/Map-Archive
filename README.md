@@ -60,6 +60,10 @@ Map-Archive/
 │   ├── Map/        Reference maps of Eurth (PNG)
 │   ├── Overlay/    Transparent overlays (PNG)
 │   └── PSD/        Layered maps and overlays (PSD)
+├── Fill/
+│   ├── IGS/        The colour fill of each overlay alone, as an indexed PNG (index = class, 0 = nothing)
+│   ├── IOAA/       The same for the atlas plates
+│   └── fills.json  Palette and pixel count of every class
 ├── docs/
 │   └── earth_scientific_sources.md   Earth publications behind the maps' citations
 ├── LICENSE

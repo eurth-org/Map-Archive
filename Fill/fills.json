@@ -1,0 +1,5256 @@
+{
+ "IOAA/ioaa_plate10a_genesis_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#aa3232",
+   "#b4d6b4",
+   "#d6e6d6",
+   "#de6e3c",
+   "#ecaa50",
+   "#edd678"
+  ],
+  "pixels": [
+   591113,
+   911668,
+   800959,
+   882639,
+   952599,
+   820571
+  ],
+  "src": "clim/layers_ioaa10a_genesis_overlay/fill.png"
+ },
+ "IOAA/ioaa_plate10a_potential_intensity_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#3aa6d8",
+   "#e0301e",
+   "#ff6f00",
+   "#ffab00",
+   "#ffd84d"
+  ],
+  "pixels": [
+   1654224,
+   650144,
+   3759712,
+   2033200,
+   1192768
+  ],
+  "src": "clim/layers_ioaa10a_potential_intensity_overlay/fill.png"
+ },
+ "IOAA/ioaa_plate10a_shear_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#a0d2aa",
+   "#be6450",
+   "#d2ecd6",
+   "#e2a06e",
+   "#f0dca0",
+   "#f6faf6"
+  ],
+  "pixels": [
+   2209104,
+   4802288,
+   3606944,
+   6206912,
+   2986448,
+   3505408
+  ],
+  "src": "clim/layers_ioaa10a_shear_overlay/fill.png"
+ },
+ "IOAA/ioaa_plate10a_strongest_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#3aa6d8",
+   "#70bbdb",
+   "#9b0058",
+   "#b44781",
+   "#e0301e",
+   "#e36859",
+   "#fa9444",
+   "#fabe44",
+   "#fade7a",
+   "#ff6f00",
+   "#ffab00",
+   "#ffd84d"
+  ],
+  "pixels": [
+   2098928,
+   198016,
+   18992,
+   576,
+   273952,
+   3984,
+   11920,
+   17568,
+   42832,
+   895136,
+   1003184,
+   1266960
+  ],
+  "src": "clim/layers_ioaa10a_strongest_overlay/fill.png"
+ },
+ "IOAA/ioaa_plate10a_tracks_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#967cc0",
+   "#b2a0d2",
+   "#ccc2e2",
+   "#e2deed"
+  ],
+  "pixels": [
+   21223,
+   932313,
+   994653,
+   907449
+  ],
+  "src": "clim/layers_ioaa10a_tracks_overlay/fill.png"
+ },
+ "IOAA/ioaa_plate10b_hurricanes_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#961428",
+   "#a0c4d2",
+   "#ccdebe",
+   "#d23232",
+   "#f0783c",
+   "#f8b85a",
+   "#f9e28c"
+  ],
+  "pixels": [
+   20470,
+   166703,
+   180286,
+   38548,
+   51916,
+   97948,
+   107779
+  ],
+  "src": "clim/layers_ioaa10b_hurricanes_overlay/fill.png"
+ },
+ "IOAA/ioaa_plate10b_major_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#a0c4d2",
+   "#ccdebe",
+   "#d23232",
+   "#f0783c",
+   "#f8b85a",
+   "#f9e28c"
+  ],
+  "pixels": [
+   124377,
+   66119,
+   705,
+   6124,
+   40127,
+   33868
+  ],
+  "src": "clim/layers_ioaa10b_major_overlay/fill.png"
+ },
+ "IOAA/ioaa_plate10b_surge_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#143282",
+   "#3264b4",
+   "#6096ce",
+   "#96c0e2",
+   "#c8def0"
+  ],
+  "pixels": [
+   2558,
+   51619,
+   90457,
+   230045,
+   227741
+  ],
+  "src": "clim/layers_ioaa10b_surge_overlay/fill.png"
+ },
+ "IOAA/ioaa_plate10b_wind100_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#3aa6d8",
+   "#68b8db",
+   "#e0301e",
+   "#e35f50",
+   "#fb8f38",
+   "#fbbc38",
+   "#fbdd73",
+   "#ff6f00",
+   "#ffab00",
+   "#ffd84d"
+  ],
+  "pixels": [
+   2576032,
+   243712,
+   159648,
+   1792,
+   13568,
+   15712,
+   51184,
+   940736,
+   979184,
+   1431408
+  ],
+  "src": "clim/layers_ioaa10b_wind100_overlay/fill.png"
+ },
+ "IOAA/ioaa_plate11_cooling_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#1e1e6e",
+   "#323c96",
+   "#4664b4",
+   "#648cc8",
+   "#7881bb",
+   "#8499cd",
+   "#8cb4dc",
+   "#96b1d9",
+   "#aec9e5",
+   "#b4d2ea",
+   "#c6daed",
+   "#d2e3f2",
+   "#d8e6f2",
+   "#e5edf6",
+   "#e7f0f8"
+  ],
+  "pixels": [
+   2471740,
+   1588241,
+   1041424,
+   1348888,
+   527,
+   426928,
+   1385807,
+   3097191,
+   2860857,
+   2267589,
+   4313225,
+   504111,
+   7914930,
+   2776096,
+   2446
+  ],
+  "src": "clim/layers_ioaa11_cooling_overlay/fill.png"
+ },
+ "IOAA/ioaa_plate11_glacial_biomes_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#28783c",
+   "#5a826e",
+   "#5aa05a",
+   "#c8b45a",
+   "#c8c3d2",
+   "#d6cea0",
+   "#e2d282",
+   "#f0deb4",
+   "#fafcff"
+  ],
+  "pixels": [
+   381408,
+   345904,
+   1341728,
+   321264,
+   535696,
+   596128,
+   882624,
+   598512,
+   5594816
+  ],
+  "src": "clim/layers_ioaa11_glacial_biomes_overlay/fill.png"
+ },
+ "IOAA/ioaa_plate11_glacial_permafrost_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#6e3c82",
+   "#aa78b9",
+   "#dcc3e2",
+   "#fafcff"
+  ],
+  "pixels": [
+   245216,
+   235664,
+   186800,
+   5594816
+  ],
+  "src": "clim/layers_ioaa11_glacial_permafrost_overlay/fill.png"
+ },
+ "IOAA/ioaa_plate11_holocene_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#78a0d2",
+   "#adc4e2",
+   "#bed2e6",
+   "#c85032",
+   "#d0deec",
+   "#d59d92",
+   "#e7c0a6",
+   "#e9edee",
+   "#ec965a",
+   "#ecdec9",
+   "#f0f0ec",
+   "#f6d2a0"
+  ],
+  "pixels": [
+   963069,
+   4614,
+   3557185,
+   967921,
+   39136,
+   85,
+   46830,
+   9565,
+   2762366,
+   11378,
+   164115,
+   168028
+  ],
+  "src": "clim/layers_ioaa11_holocene_overlay/fill.png"
+ },
+ "IOAA/ioaa_plate11_paleogeography_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#284c8c",
+   "#3c68aa",
+   "#5696c8",
+   "#5786c0",
+   "#76a2d2",
+   "#94bae0",
+   "#b2ceea",
+   "#c4af80",
+   "#cce0f2",
+   "#e2eef8",
+   "#f6fafe"
+  ],
+  "pixels": [
+   113715,
+   348788,
+   4178,
+   405982,
+   568013,
+   700273,
+   790315,
+   1129540,
+   896237,
+   848933,
+   922824
+  ],
+  "src": "clim/layers_ioaa11_paleogeography_overlay/fill.png"
+ },
+ "IOAA/ioaa_plate12_oscillation_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#466eb4",
+   "#78a0d2",
+   "#8c141e",
+   "#aac8e6",
+   "#c83c32",
+   "#d2e2f0",
+   "#e67850",
+   "#f4b48c",
+   "#f5f5f0",
+   "#fadcbe"
+  ],
+  "pixels": [
+   816,
+   24784,
+   7680,
+   152736,
+   17600,
+   150288,
+   201424,
+   9768224,
+   2372880,
+   10620672
+  ],
+  "src": "clim/layers_ioaa12_oscillation_overlay/fill.png"
+ },
+ "IOAA/ioaa_plate12_precipitation_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#1e6464",
+   "#469678",
+   "#75a0a4",
+   "#82c496",
+   "#8c501e",
+   "#8cbbaf",
+   "#add5bf",
+   "#b2957d",
+   "#b4783c",
+   "#bee2be",
+   "#c8ab8e",
+   "#cee5d5",
+   "#d6aa6e",
+   "#dac6a9",
+   "#e7deca",
+   "#ebd6aa",
+   "#ebf0f1",
+   "#f4f4f0"
+  ],
+  "pixels": [
+   357397,
+   595462,
+   482439,
+   1113445,
+   184641,
+   1032223,
+   3391715,
+   92939,
+   646195,
+   1112508,
+   578928,
+   4052824,
+   1726305,
+   3661528,
+   4865797,
+   1529252,
+   5147315,
+   1429087
+  ],
+  "src": "clim/layers_ioaa12_precipitation_overlay/fill.png"
+ },
+ "IOAA/ioaa_plate12_temperature_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#283c8c",
+   "#466eb4",
+   "#78a0d2",
+   "#8c141e",
+   "#aac8e6",
+   "#c83c32",
+   "#d2e2f0",
+   "#e67850",
+   "#f4b48c",
+   "#f4f4f0",
+   "#fadcbe"
+  ],
+  "pixels": [
+   135990,
+   80487,
+   226470,
+   524604,
+   388927,
+   1244854,
+   797611,
+   5577850,
+   10739409,
+   4299218,
+   7984580
+  ],
+  "src": "clim/layers_ioaa12_temperature_overlay/fill.png"
+ },
+ "IOAA/ioaa_plate13_irradiation_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#303e78",
+   "#4060a0",
+   "#568cbe",
+   "#78b6c3",
+   "#aa2828",
+   "#aad2aa",
+   "#de6030",
+   "#e2e28c",
+   "#f0963c",
+   "#f6c85a"
+  ],
+  "pixels": [
+   373958,
+   1526306,
+   2701760,
+   744784,
+   172892,
+   537464,
+   399846,
+   656082,
+   597137,
+   984063
+  ],
+  "src": "clim/layers_ioaa13_irradiation_overlay/fill.png"
+ },
+ "IOAA/ioaa_plate13_pvout_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#3c508c",
+   "#5a82b4",
+   "#8cb4be",
+   "#aa2c28",
+   "#c3d6a0",
+   "#e26e32",
+   "#e2eaf3",
+   "#f0dc78",
+   "#f6b246"
+  ],
+  "pixels": [
+   457868,
+   571064,
+   2705898,
+   176160,
+   2119337,
+   452815,
+   111608,
+   1342252,
+   757290
+  ],
+  "src": "clim/layers_ioaa13_pvout_overlay/fill.png"
+ },
+ "IOAA/ioaa_plate13_sunshine_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#46506e",
+   "#6e7896",
+   "#a0aab4",
+   "#d6d2aa",
+   "#ec7828",
+   "#f4dc78",
+   "#fab43c"
+  ],
+  "pixels": [
+   260824,
+   412332,
+   621408,
+   1476206,
+   318935,
+   1626551,
+   3978036
+  ],
+  "src": "clim/layers_ioaa13_sunshine_overlay/fill.png"
+ },
+ "IOAA/ioaa_plate14_cdd_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#6e101e",
+   "#a02428",
+   "#c3402e",
+   "#de6438",
+   "#ec8846",
+   "#ecf0f4",
+   "#f4aa5a",
+   "#f8c882",
+   "#fae0aa",
+   "#faf0d6",
+   "#ffffff"
+  ],
+  "pixels": [
+   29640,
+   452581,
+   795292,
+   393049,
+   355332,
+   1031237,
+   478537,
+   845852,
+   358220,
+   516775,
+   3437777
+  ],
+  "src": "clim/layers_ioaa14_cdd_overlay/fill.png"
+ },
+ "IOAA/ioaa_plate14_frost_free_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#64a0b4",
+   "#6eb996",
+   "#788cc8",
+   "#9696d2",
+   "#96ce78",
+   "#b9b0e0",
+   "#c8dc64",
+   "#d6d2ec",
+   "#ecd25a",
+   "#f0ece2",
+   "#ffffff"
+  ],
+  "pixels": [
+   404324,
+   756048,
+   395396,
+   260252,
+   841252,
+   81804,
+   185708,
+   25464,
+   2176924,
+   120888,
+   3442536
+  ],
+  "src": "clim/layers_ioaa14_frost_free_overlay/fill.png"
+ },
+ "IOAA/ioaa_plate14_gdd_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#509646",
+   "#78b45a",
+   "#a0c878",
+   "#b45028",
+   "#c8b446",
+   "#c8dca0",
+   "#dc8c32",
+   "#e2e8c8",
+   "#f0ece2",
+   "#ffffff"
+  ],
+  "pixels": [
+   389432,
+   395228,
+   712088,
+   1144892,
+   571940,
+   381344,
+   451808,
+   770480,
+   430848,
+   3442536
+  ],
+  "src": "clim/layers_ioaa14_gdd_overlay/fill.png"
+ },
+ "IOAA/ioaa_plate14_hdd_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#1e1e5a",
+   "#283682",
+   "#3254a0",
+   "#4674b9",
+   "#6496ce",
+   "#8cb4dc",
+   "#b4cee8",
+   "#d6e2f0",
+   "#f0ecec",
+   "#faf0dc",
+   "#ffffff"
+  ],
+  "pixels": [
+   463344,
+   552782,
+   358375,
+   452434,
+   472580,
+   581088,
+   440282,
+   332300,
+   206631,
+   1396699,
+   3437777
+  ],
+  "src": "clim/layers_ioaa14_hdd_overlay/fill.png"
+ },
+ "IOAA/ioaa_plate14_zones_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#5aaac8",
+   "#5abe96",
+   "#788cdc",
+   "#8cc864",
+   "#9696dc",
+   "#aaaae6",
+   "#c3c3f0",
+   "#c8d250",
+   "#d24650",
+   "#d6d6ff",
+   "#dee6f0",
+   "#e66e46",
+   "#f0a046",
+   "#f0c850",
+   "#ffffff"
+  ],
+  "pixels": [
+   382239,
+   616545,
+   344023,
+   498601,
+   394073,
+   297259,
+   145112,
+   362100,
+   599881,
+   176388,
+   45505,
+   562656,
+   432914,
+   399219,
+   3437777
+  ],
+  "src": "clim/layers_ioaa14_zones_overlay/fill.png"
+ },
+ "IOAA/ioaa_plate15_currents_fill.png": {
+  "kind": "rgba",
+  "colours": 2303,
+  "src": "clim/layers_ioaa15_currents_overlay/fill.png"
+ },
+ "IOAA/ioaa_plate15_k1_fill.png": {
+  "kind": "rgba",
+  "colours": 2208,
+  "src": "clim/layers_ioaa15_k1_overlay/fill.png"
+ },
+ "IOAA/ioaa_plate15_m2_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#64a0d4",
+   "#6ebeaa",
+   "#8cbae2",
+   "#b4d0ec",
+   "#b4d278",
+   "#c84632",
+   "#d6dee8",
+   "#d6e4f4",
+   "#f0963c",
+   "#f0d25a",
+   "#f0f4fa"
+  ],
+  "pixels": [
+   4327022,
+   1777990,
+   4486706,
+   6107012,
+   390909,
+   1859,
+   2738977,
+   1997859,
+   6039,
+   106616,
+   1364719
+  ],
+  "src": "clim/layers_ioaa15_m2_overlay/fill.png"
+ },
+ "IOAA/ioaa_plate15_range_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#64aac8",
+   "#78be8c",
+   "#96c4e2",
+   "#a01e3c",
+   "#c8d25a",
+   "#c8dcec",
+   "#dc6432",
+   "#f0aa3c"
+  ],
+  "pixels": [
+   970298,
+   342515,
+   817051,
+   1920,
+   105447,
+   1357752,
+   6046,
+   37946
+  ],
+  "src": "clim/layers_ioaa15_range_overlay/fill.png"
+ },
+ "IOAA/ioaa_plate15_tide_type_fill.png": {
+  "kind": "rgba",
+  "colours": 1178,
+  "src": "clim/layers_ioaa15_tide_type_overlay/fill.png"
+ },
+ "IOAA/ioaa_plate16_cvi_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#78aa6e",
+   "#c82828",
+   "#e6dc78",
+   "#f0963c"
+  ],
+  "pixels": [
+   982470,
+   894248,
+   788253,
+   974004
+  ],
+  "src": "clim/layers_ioaa16_cvi_overlay/fill.png"
+ },
+ "IOAA/ioaa_plate16_flood_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#c82828",
+   "#f6ce8c"
+  ],
+  "pixels": [
+   384403,
+   437766
+  ],
+  "src": "clim/layers_ioaa16_flood_overlay/fill.png"
+ },
+ "IOAA/ioaa_plate16_land_motion_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#14643c",
+   "#3c965a",
+   "#82c38c",
+   "#aa1e32",
+   "#c8e3c8",
+   "#f6aa82",
+   "#fadcc8"
+  ],
+  "pixels": [
+   221520,
+   503760,
+   543328,
+   21296,
+   416016,
+   90672,
+   144288
+  ],
+  "src": "clim/layers_ioaa16_land_motion_overlay/fill.png"
+ },
+ "IOAA/ioaa_plate16_rise_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#286e3c",
+   "#5a78c4",
+   "#5aa064",
+   "#6ea0d4",
+   "#825ab4",
+   "#8c1450",
+   "#96bee2",
+   "#aad2aa",
+   "#b43c8c",
+   "#bed6ec",
+   "#dcecf0"
+  ],
+  "pixels": [
+   52064,
+   678220,
+   78249,
+   893135,
+   413094,
+   14708,
+   533300,
+   128744,
+   49756,
+   469504,
+   328201
+  ],
+  "src": "clim/layers_ioaa16_rise_overlay/fill.png"
+ },
+ "IOAA/ioaa_plate16_waves_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#462878",
+   "#5050a0",
+   "#5a78be",
+   "#6e96ce",
+   "#8cb4dc",
+   "#b0cce8",
+   "#d2e2f2",
+   "#ecf2f8"
+  ],
+  "pixels": [
+   4471120,
+   2157600,
+   1559600,
+   1437120,
+   2700256,
+   5540768,
+   3223152,
+   2227488
+  ],
+  "src": "clim/layers_ioaa16_waves_overlay/fill.png"
+ },
+ "IOAA/ioaa_plate17_gps_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#6478c3",
+   "#a0b4dc",
+   "#d2dcec"
+  ],
+  "pixels": [
+   7905056,
+   5864832,
+   4448672
+  ],
+  "src": "clim/layers_ioaa17_gps_overlay/fill.png"
+ },
+ "IOAA/ioaa_plate17_grid_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#b03232",
+   "#e28246",
+   "#ece3be",
+   "#f0c878"
+  ],
+  "pixels": [
+   173844,
+   548786,
+   186714,
+   531213
+  ],
+  "src": "clim/layers_ioaa17_grid_overlay/fill.png"
+ },
+ "IOAA/ioaa_plate17_kp_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#1e7850",
+   "#46aa64",
+   "#91bab0",
+   "#96cd6e",
+   "#a1ceb8",
+   "#c1dcbc",
+   "#c83c46",
+   "#d5a2ac",
+   "#e0e1bc",
+   "#e1baac",
+   "#e6dc6e",
+   "#e7d2b0",
+   "#e87846",
+   "#f5b450"
+  ],
+  "pixels": [
+   3972804,
+   353034,
+   5904808,
+   136139,
+   1108029,
+   591041,
+   61422,
+   306923,
+   598895,
+   602802,
+   126874,
+   599482,
+   120401,
+   124799
+  ],
+  "src": "clim/layers_ioaa17_kp_overlay/fill.png"
+ },
+ "IOAA/ioaa_plate17_nights_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#145a6e",
+   "#1e325a",
+   "#1e8282",
+   "#3caa96",
+   "#6ec8a0",
+   "#8daebc",
+   "#919eb4",
+   "#91bec4",
+   "#9dcecc",
+   "#aadcb4",
+   "#b1dad0",
+   "#c9e2d8",
+   "#d6ecd6",
+   "#dae8e5"
+  ],
+  "pixels": [
+   999135,
+   467041,
+   872702,
+   1884560,
+   317534,
+   21801,
+   293,
+   3066819,
+   1744867,
+   92641,
+   2907024,
+   463567,
+   176065,
+   982426
+  ],
+  "src": "clim/layers_ioaa17_nights_overlay/fill.png"
+ },
+ "IOAA/ioaa_plate18_extreme_uv_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#461464",
+   "#64288c",
+   "#884cb0",
+   "#aa78c8",
+   "#c8aadc",
+   "#e2d2ec"
+  ],
+  "pixels": [
+   548000,
+   620512,
+   468464,
+   427280,
+   139552,
+   69344
+  ],
+  "src": "clim/layers_ioaa18_extreme_uv_overlay/fill.png"
+ },
+ "IOAA/ioaa_plate18_ozone_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#3c6ec8",
+   "#46a0c8",
+   "#5a50b4",
+   "#6ec4aa",
+   "#b4d678",
+   "#ebd65a",
+   "#f4a03c"
+  ],
+  "pixels": [
+   8732586,
+   3976510,
+   2135620,
+   3330642,
+   4927212,
+   4603522,
+   4293908
+  ],
+  "src": "clim/layers_ioaa18_ozone_overlay/fill.png"
+ },
+ "IOAA/ioaa_plate18_uv_january_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#5a1e78",
+   "#8cc85a",
+   "#a03caa",
+   "#e24632",
+   "#e7f0e7",
+   "#f0e650",
+   "#f6aa3c"
+  ],
+  "pixels": [
+   207588,
+   4187525,
+   4039535,
+   5774292,
+   8301890,
+   6608211,
+   2880959
+  ],
+  "src": "clim/layers_ioaa18_uv_january_overlay/fill.png"
+ },
+ "IOAA/ioaa_plate18_uv_july_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#5a1e78",
+   "#8cc85a",
+   "#a03caa",
+   "#e24632",
+   "#e7f0e7",
+   "#f0e650",
+   "#f6aa3c"
+  ],
+  "pixels": [
+   94214,
+   5327456,
+   2775127,
+   7106382,
+   8716860,
+   4814570,
+   3165391
+  ],
+  "src": "clim/layers_ioaa18_uv_july_overlay/fill.png"
+ },
+ "IOAA/ioaa_plate19_aod_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#823c28",
+   "#b05c32",
+   "#ce7e40",
+   "#e2a056",
+   "#f0be74",
+   "#f6d496",
+   "#fae6b9",
+   "#fbf3db",
+   "#fbf4db",
+   "#fbf4dc",
+   "#fcf3db",
+   "#fcf3dc",
+   "#fcf4db",
+   "#fcf4dc",
+   "#ffffff"
+  ],
+  "pixels": [
+   11461,
+   82944,
+   118095,
+   91548,
+   96684,
+   251339,
+   523391,
+   8205,
+   5960,
+   116383,
+   8879,
+   89891,
+   52883,
+   659033,
+   10532640
+  ],
+  "src": "clim/layers_ioaa19_aod_overlay/fill.png"
+ },
+ "IOAA/ioaa_plate19_deposition_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#a66032",
+   "#bcd0dc",
+   "#c88846",
+   "#d6e2ec",
+   "#dcb06e",
+   "#e2cea0"
+  ],
+  "pixels": [
+   206256,
+   2243408,
+   324304,
+   2630016,
+   866480,
+   1652672
+  ],
+  "src": "clim/layers_ioaa19_deposition_overlay/fill.png"
+ },
+ "IOAA/ioaa_plate19_season_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#2850a0",
+   "#3c78be",
+   "#463ca0",
+   "#5aaac8",
+   "#6ebe96",
+   "#783c96",
+   "#a03c78",
+   "#aac85a",
+   "#c84646",
+   "#e26e32",
+   "#e6c83c",
+   "#f0a032"
+  ],
+  "pixels": [
+   265632,
+   50464,
+   11312,
+   2800,
+   2160,
+   28336,
+   75360,
+   16320,
+   19168,
+   5296,
+   10800,
+   134384
+  ],
+  "src": "clim/layers_ioaa19_season_overlay/fill.png"
+ },
+ "IOAA/ioaa_plate19_sources_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#b05032",
+   "#c3b08c",
+   "#d6a03c",
+   "#ded6a8"
+  ],
+  "pixels": [
+   36448,
+   128960,
+   83296,
+   457328
+  ],
+  "src": "clim/layers_ioaa19_sources_overlay/fill.png"
+ },
+ "IOAA/ioaa_plate19_storms_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#5a181e",
+   "#822824",
+   "#a84228",
+   "#c46432",
+   "#d88842",
+   "#e6aa5a",
+   "#f0c878",
+   "#f6dea0",
+   "#f8ecc8"
+  ],
+  "pixels": [
+   25377,
+   38827,
+   32890,
+   48936,
+   56457,
+   164597,
+   158659,
+   96303,
+   156608
+  ],
+  "src": "clim/layers_ioaa19_storms_overlay/fill.png"
+ },
+ "IOAA/ioaa_plate1a_ann_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#2b0a3d",
+   "#2d5bbf",
+   "#3a3fa6",
+   "#3b7fd0",
+   "#3d1460",
+   "#4a2386",
+   "#560720",
+   "#5aa0dd",
+   "#7c0b1d",
+   "#86bfe6",
+   "#a3161c",
+   "#b5dbef",
+   "#c5311f",
+   "#dceff6",
+   "#dd5326",
+   "#ee7a2f",
+   "#f6a03e",
+   "#f6f1c4",
+   "#fbc25b",
+   "#fbe08d"
+  ],
+  "pixels": [
+   320,
+   126908,
+   99260,
+   652768,
+   844,
+   1988,
+   20,
+   1008200,
+   3972,
+   620872,
+   6329108,
+   1699612,
+   4024052,
+   2076352,
+   2813204,
+   2597088,
+   2659228,
+   2386324,
+   2576336,
+   2323544
+  ],
+  "src": "clim/layers_ioaa1a_ann_overlay/fill.png"
+ },
+ "IOAA/ioaa_plate1a_range_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#14193a",
+   "#1a2d4b",
+   "#1c4357",
+   "#215b5f",
+   "#2b7465",
+   "#3c8e6c",
+   "#58a873",
+   "#7cc07f",
+   "#a3d394",
+   "#c7e6b4",
+   "#e3f1d6",
+   "#f7fbf3"
+  ],
+  "pixels": [
+   2320,
+   42200,
+   752204,
+   842892,
+   765732,
+   966876,
+   1122016,
+   1210080,
+   1196964,
+   5853236,
+   10745184,
+   8500296
+  ],
+  "src": "clim/layers_ioaa1a_range_overlay/fill.png"
+ },
+ "IOAA/ioaa_plate1b_jan_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#2b0a3d",
+   "#2d5bbf",
+   "#3a3fa6",
+   "#3b7fd0",
+   "#3d1460",
+   "#4a2386",
+   "#560720",
+   "#5aa0dd",
+   "#7c0b1d",
+   "#86bfe6",
+   "#a3161c",
+   "#b5dbef",
+   "#c5311f",
+   "#dceff6",
+   "#dd5326",
+   "#ee7a2f",
+   "#f6a03e",
+   "#f6f1c4",
+   "#fbc25b",
+   "#fbe08d"
+  ],
+  "pixels": [
+   640,
+   29180,
+   12860,
+   66940,
+   3248,
+   9916,
+   8,
+   95708,
+   16492,
+   285428,
+   6065968,
+   2519180,
+   3883908,
+   2017320,
+   2742068,
+   2376448,
+   2236416,
+   1980832,
+   2580880,
+   5076560
+  ],
+  "src": "clim/layers_ioaa1b_jan_overlay/fill.png"
+ },
+ "IOAA/ioaa_plate1b_jul_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#2b0a3d",
+   "#2d5bbf",
+   "#3a3fa6",
+   "#3b7fd0",
+   "#3d1460",
+   "#4a2386",
+   "#560720",
+   "#5aa0dd",
+   "#7c0b1d",
+   "#86bfe6",
+   "#a3161c",
+   "#b5dbef",
+   "#c5311f",
+   "#dceff6",
+   "#dd5326",
+   "#ee7a2f",
+   "#f6a03e",
+   "#f6f1c4",
+   "#fbc25b",
+   "#fbe08d"
+  ],
+  "pixels": [
+   46980,
+   494076,
+   878056,
+   325192,
+   98388,
+   642340,
+   120028,
+   303676,
+   414296,
+   345392,
+   6477596,
+   327708,
+   4427304,
+   2332052,
+   2880400,
+   2675380,
+   2411208,
+   2428916,
+   2312720,
+   2058292
+  ],
+  "src": "clim/layers_ioaa1b_jul_overlay/fill.png"
+ },
+ "IOAA/ioaa_plate1c_tmax_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#3056ba",
+   "#346cc7",
+   "#3744aa",
+   "#3c0413",
+   "#3e82d2",
+   "#5d071f",
+   "#6cace0",
+   "#860e1c",
+   "#88c0e6",
+   "#a7d2ec",
+   "#b1211d",
+   "#c2e2f1",
+   "#d14122",
+   "#dceff6",
+   "#e76a2b",
+   "#f39539",
+   "#f6f1c4",
+   "#fabb56",
+   "#fbdd89"
+  ],
+  "pixels": [
+   1324,
+   1500,
+   372,
+   45700,
+   76,
+   223028,
+   7276,
+   612396,
+   91500,
+   742704,
+   1269712,
+   2307740,
+   9208632,
+   2950780,
+   3131916,
+   2794020,
+   4073056,
+   2387852,
+   2150416
+  ],
+  "src": "clim/layers_ioaa1c_tmax_overlay/fill.png"
+ },
+ "IOAA/ioaa_plate1c_tmin_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#3056ba",
+   "#346cc7",
+   "#350f51",
+   "#3744aa",
+   "#3e82d2",
+   "#401768",
+   "#413196",
+   "#482181",
+   "#5298da",
+   "#6cace0",
+   "#88c0e6",
+   "#a7d2ec",
+   "#c2e2f1",
+   "#d14122",
+   "#dceff6",
+   "#e76a2b",
+   "#f39539",
+   "#f6f1c4",
+   "#fabb56",
+   "#fbdd89"
+  ],
+  "pixels": [
+   437824,
+   380828,
+   372,
+   738756,
+   390996,
+   74472,
+   891020,
+   199424,
+   496140,
+   2264388,
+   2013692,
+   2275932,
+   2534100,
+   3033016,
+   2502748,
+   4297864,
+   2756128,
+   2119932,
+   2423432,
+   2168936
+  ],
+  "src": "clim/layers_ioaa1c_tmin_overlay/fill.png"
+ },
+ "IOAA/ioaa_plate20_burned_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#641428",
+   "#962424",
+   "#be4628",
+   "#d86e34",
+   "#e7984c",
+   "#f0be6e",
+   "#f4da96",
+   "#f6ecc4"
+  ],
+  "pixels": [
+   35024,
+   142196,
+   291176,
+   446949,
+   710109,
+   953649,
+   1395716,
+   680357
+  ],
+  "src": "clim/layers_ioaa20_burned_overlay/fill.png"
+ },
+ "IOAA/ioaa_plate20_danger_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#5a0a32",
+   "#821432",
+   "#aa2828",
+   "#c84828",
+   "#de7032",
+   "#ec9646",
+   "#f4ba64",
+   "#f8d88c",
+   "#faecbe"
+  ],
+  "pixels": [
+   272183,
+   130698,
+   217338,
+   620304,
+   461498,
+   619337,
+   836440,
+   549395,
+   464789
+  ],
+  "src": "clim/layers_ioaa20_danger_overlay/fill.png"
+ },
+ "IOAA/ioaa_plate20_regime_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#5a6e46",
+   "#96aa5a",
+   "#c87850",
+   "#d6dece",
+   "#ecbe5a"
+  ],
+  "pixels": [
+   925808,
+   1550944,
+   247728,
+   584544,
+   2010640
+  ],
+  "src": "clim/layers_ioaa20_regime_overlay/fill.png"
+ },
+ "IOAA/ioaa_plate20_return_interval_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#649678",
+   "#781428",
+   "#a0c3a0",
+   "#be3c28",
+   "#d6e2c3",
+   "#e88c46",
+   "#f4ce8c"
+  ],
+  "pixels": [
+   641984,
+   8960,
+   772912,
+   463840,
+   1322000,
+   1063328,
+   1046640
+  ],
+  "src": "clim/layers_ioaa20_return_interval_overlay/fill.png"
+ },
+ "IOAA/ioaa_plate20_season_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#2850a0",
+   "#3c78be",
+   "#463ca0",
+   "#5aaac8",
+   "#6ebe96",
+   "#783c96",
+   "#a03c78",
+   "#aac85a",
+   "#c84646",
+   "#e26e32",
+   "#e6c83c",
+   "#f0a032"
+  ],
+  "pixels": [
+   292400,
+   638976,
+   134048,
+   394032,
+   372816,
+   78352,
+   90832,
+   386432,
+   109280,
+   460320,
+   681776,
+   1038416
+  ],
+  "src": "clim/layers_ioaa20_season_overlay/fill.png"
+ },
+ "IOAA/ioaa_plate21_capacity_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#6eaab0",
+   "#8cc374",
+   "#962446",
+   "#96b6d2",
+   "#c3d0de",
+   "#dcdc64",
+   "#e26a32",
+   "#e6e8ec",
+   "#f6b242"
+  ],
+  "pixels": [
+   4538202,
+   4877109,
+   7220382,
+   2968671,
+   2265105,
+   1856178,
+   1112682,
+   5835656,
+   1326015
+  ],
+  "src": "clim/layers_ioaa21_capacity_overlay/fill.png"
+ },
+ "IOAA/ioaa_plate21_offshore_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#10548c",
+   "#60a0d6"
+  ],
+  "pixels": [
+   63292,
+   1875272
+  ],
+  "src": "clim/layers_ioaa21_offshore_overlay/fill.png"
+ },
+ "IOAA/ioaa_plate21_power_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#68a6ce",
+   "#6ebea0",
+   "#781e50",
+   "#96c3e0",
+   "#bed96e",
+   "#c8dcec",
+   "#d64c34",
+   "#ecedf2",
+   "#f2963c",
+   "#f6d254"
+  ],
+  "pixels": [
+   4672303,
+   2740195,
+   33640,
+   4076650,
+   3335447,
+   3294347,
+   4074698,
+   4063281,
+   3042371,
+   2667068
+  ],
+  "src": "clim/layers_ioaa21_power_overlay/fill.png"
+ },
+ "IOAA/ioaa_plate21_speed_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#58aaa0",
+   "#802060",
+   "#80b9d6",
+   "#82c36e",
+   "#bed6e8",
+   "#cc3838",
+   "#dede60",
+   "#e8ecf0",
+   "#ea7830",
+   "#f6b840"
+  ],
+  "pixels": [
+   3177578,
+   4496936,
+   3390502,
+   5456690,
+   1336709,
+   2537861,
+   5957703,
+   626889,
+   1934843,
+   3084289
+  ],
+  "src": "clim/layers_ioaa21_speed_overlay/fill.png"
+ },
+ "IOAA/ioaa_plate22_bleaching_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#c8ecfa",
+   "#e53835",
+   "#ecece8",
+   "#ffb74d",
+   "#fff176"
+  ],
+  "pixels": [
+   397196,
+   836,
+   2663,
+   134874,
+   7630474
+  ],
+  "src": "clim/layers_ioaa22_bleaching_overlay/fill.png"
+ },
+ "IOAA/ioaa_plate22_habitats_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#1b5e20",
+   "#455a9c",
+   "#56b05a",
+   "#8a6c1e",
+   "#9575cd",
+   "#d7b98e",
+   "#ec5468",
+   "#fafafa"
+  ],
+  "pixels": [
+   164466,
+   140293,
+   14765,
+   238736,
+   428230,
+   9284,
+   129255,
+   40
+  ],
+  "src": "clim/layers_ioaa22_habitats_overlay/fill.png"
+ },
+ "IOAA/ioaa_plate22_pressure_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#993404",
+   "#d85f0e",
+   "#fe9929",
+   "#fed88e",
+   "#ffffd4"
+  ],
+  "pixels": [
+   463473,
+   627237,
+   738935,
+   1157453,
+   5264103
+  ],
+  "src": "clim/layers_ioaa22_pressure_overlay/fill.png"
+ },
+ "IOAA/ioaa_plate22_productivity_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#084020",
+   "#146432",
+   "#389446",
+   "#74b96e",
+   "#aad4a0",
+   "#d6e6d6",
+   "#f0f4fa"
+  ],
+  "pixels": [
+   7840,
+   558394,
+   4735535,
+   3417955,
+   4632074,
+   9242251,
+   679528
+  ],
+  "src": "clim/layers_ioaa22_productivity_overlay/fill.png"
+ },
+ "IOAA/ioaa_plate22_species_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#253494",
+   "#2c7fb8",
+   "#41b6c3",
+   "#7fcdbb",
+   "#c7e9b4",
+   "#ffffcc"
+  ],
+  "pixels": [
+   414369,
+   1269354,
+   1364828,
+   1452489,
+   691126,
+   1540556
+  ],
+  "src": "clim/layers_ioaa22_species_overlay/fill.png"
+ },
+ "IOAA/ioaa_plate2a_aridity_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#66bc63",
+   "#a50026",
+   "#c9d3da",
+   "#e6f598",
+   "#f46d43",
+   "#fdc66b"
+  ],
+  "pixels": [
+   3001216,
+   23712,
+   3408640,
+   823552,
+   349888,
+   1075888
+  ],
+  "src": "clim/layers_ioaa2a_aridity_overlay/fill.png"
+ },
+ "IOAA/ioaa_plate2a_precipitation_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#084081",
+   "#0868ac",
+   "#43a2ca",
+   "#7bcbc4",
+   "#8c510a",
+   "#a8ddb5",
+   "#bf812d",
+   "#dec27d",
+   "#e0f3db",
+   "#f6e8c2"
+  ],
+  "pixels": [
+   8544,
+   164736,
+   2938608,
+   1115664,
+   3370624,
+   3144992,
+   2839312,
+   5649056,
+   5566240,
+   7202224
+  ],
+  "src": "clim/layers_ioaa2a_precipitation_overlay/fill.png"
+ },
+ "IOAA/ioaa_plate2b_jan_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#003c30",
+   "#01655e",
+   "#34978f",
+   "#80cdc1",
+   "#8c510a",
+   "#bf812d",
+   "#c7eae5",
+   "#dec27d",
+   "#f6e8c2"
+  ],
+  "pixels": [
+   6624,
+   279712,
+   781120,
+   1679584,
+   4350336,
+   6126528,
+   3356912,
+   6025872,
+   9393312
+  ],
+  "src": "clim/layers_ioaa2b_jan_overlay/fill.png"
+ },
+ "IOAA/ioaa_plate2b_jul_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#003c30",
+   "#01655e",
+   "#34978f",
+   "#80cdc1",
+   "#8c510a",
+   "#bf812d",
+   "#c7eae5",
+   "#dec27d",
+   "#f6e8c2"
+  ],
+  "pixels": [
+   42368,
+   513040,
+   808784,
+   1343216,
+   3549664,
+   3606960,
+   1978992,
+   7611840,
+   12545136
+  ],
+  "src": "clim/layers_ioaa2b_jul_overlay/fill.png"
+ },
+ "IOAA/ioaa_plate2b_si_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#1a9850",
+   "#91cf60",
+   "#d73027",
+   "#d8ef8b",
+   "#fc8d59",
+   "#fee08b"
+  ],
+  "pixels": [
+   14999424,
+   10261792,
+   9344,
+   5570512,
+   149712,
+   1009216
+  ],
+  "src": "clim/layers_ioaa2b_si_overlay/fill.png"
+ },
+ "IOAA/ioaa_plate2b_wet_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#2c4b9b",
+   "#3a6ec0",
+   "#4f9bd6",
+   "#59c2c2",
+   "#5b3a92",
+   "#62c27a",
+   "#a2347a",
+   "#a3cf4f",
+   "#d33f49",
+   "#ee6b2f",
+   "#f1d23c",
+   "#f6a530"
+  ],
+  "pixels": [
+   1499216,
+   5355856,
+   969344,
+   1672848,
+   5262144,
+   234544,
+   275568,
+   7728272,
+   1211392,
+   729216,
+   165280,
+   6896320
+  ],
+  "src": "clim/layers_ioaa2b_wet_overlay/fill.png"
+ },
+ "IOAA/ioaa_plate2c_aquifers_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#91cf60",
+   "#b2182b",
+   "#fc8d59",
+   "#fee08b"
+  ],
+  "pixels": [
+   18208,
+   224288,
+   534912,
+   504960
+  ],
+  "src": "clim/layers_ioaa2c_aquifers_overlay/fill.png"
+ },
+ "IOAA/ioaa_plate2c_recharge_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#08306b",
+   "#08519c",
+   "#3182bd",
+   "#6baed6",
+   "#9ecae1",
+   "#c5dbef",
+   "#fdd0a2",
+   "#fee6ce",
+   "#fff5eb"
+  ],
+  "pixels": [
+   161120,
+   286976,
+   350832,
+   629136,
+   655184,
+   648352,
+   713920,
+   330048,
+   4907328
+  ],
+  "src": "clim/layers_ioaa2c_recharge_overlay/fill.png"
+ },
+ "IOAA/ioaa_plate3a_jan_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#185496",
+   "#2c75b3",
+   "#4393c2",
+   "#77b4d4",
+   "#991027",
+   "#9e9e9e",
+   "#a6cfe3",
+   "#be3036",
+   "#d0e5f0",
+   "#d6604d",
+   "#ea8e70",
+   "#eaf1f4",
+   "#f7b799",
+   "#f9ede7",
+   "#fddbc7"
+  ],
+  "pixels": [
+   22432,
+   1121680,
+   1551424,
+   944240,
+   128000,
+   1513920,
+   979184,
+   400672,
+   1930256,
+   555264,
+   820608,
+   2308896,
+   4969024,
+   6865184,
+   7889216
+  ],
+  "src": "clim/layers_ioaa3a_jan_overlay/fill.png"
+ },
+ "IOAA/ioaa_plate3a_jul_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#2c75b3",
+   "#4393c2",
+   "#77b4d4",
+   "#9e9e9e",
+   "#a6cfe3",
+   "#d0e5f0",
+   "#d6604d",
+   "#ea8e70",
+   "#eaf1f4",
+   "#f7b799",
+   "#f9ede7",
+   "#fddbc7"
+  ],
+  "pixels": [
+   1538368,
+   1360496,
+   1289536,
+   1513920,
+   2126192,
+   1389792,
+   37312,
+   730272,
+   1700576,
+   7258960,
+   5334240,
+   7720336
+  ],
+  "src": "clim/layers_ioaa3a_jul_overlay/fill.png"
+ },
+ "IOAA/ioaa_plate3b_jan_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#084486",
+   "#0862a6",
+   "#1b7cb6",
+   "#1d2c74",
+   "#3496c3",
+   "#351b72",
+   "#4a1486",
+   "#4db2d2",
+   "#6ec5c8",
+   "#8ed3bd",
+   "#acdeb7",
+   "#c7e9c3",
+   "#d7efd1",
+   "#e6f5e1"
+  ],
+  "pixels": [
+   714384,
+   1352560,
+   2538064,
+   428864,
+   1436656,
+   223472,
+   42496,
+   3549616,
+   3597856,
+   3887040,
+   5799760,
+   5406272,
+   1940032,
+   1082928
+  ],
+  "src": "clim/layers_ioaa3b_jan_overlay/fill.png"
+ },
+ "IOAA/ioaa_plate3b_jul_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#084486",
+   "#0862a6",
+   "#1b7cb6",
+   "#1d2c74",
+   "#3496c3",
+   "#351b72",
+   "#4db2d2",
+   "#6ec5c8",
+   "#8ed3bd",
+   "#acdeb7",
+   "#c7e9c3",
+   "#d7efd1",
+   "#e6f5e1"
+  ],
+  "pixels": [
+   1234784,
+   855136,
+   1394672,
+   1663536,
+   2696016,
+   36896,
+   3112032,
+   4279136,
+   4684576,
+   4575632,
+   4059568,
+   3235552,
+   172464
+  ],
+  "src": "clim/layers_ioaa3b_jul_overlay/fill.png"
+ },
+ "IOAA/ioaa_plate3c_jan_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#460e83",
+   "#59007a",
+   "#593093",
+   "#6b54a5",
+   "#7e79b7",
+   "#91097d",
+   "#9793c4",
+   "#b1b0d4",
+   "#c9cae2",
+   "#ce288e",
+   "#e1e0ee",
+   "#f4f2f8",
+   "#f768a1",
+   "#ffffff"
+  ],
+  "pixels": [
+   1021680,
+   531328,
+   1862352,
+   2321936,
+   2811680,
+   268032,
+   2482016,
+   2361872,
+   3193408,
+   194656,
+   3196944,
+   5448592,
+   497936,
+   5807568
+  ],
+  "src": "clim/layers_ioaa3c_jan_overlay/fill.png"
+ },
+ "IOAA/ioaa_plate3c_jul_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#460e83",
+   "#59007a",
+   "#593093",
+   "#6b54a5",
+   "#7e79b7",
+   "#91097d",
+   "#9793c4",
+   "#b1b0d4",
+   "#c9cae2",
+   "#ce288e",
+   "#e1e0ee",
+   "#f4f2f8",
+   "#f768a1",
+   "#ffffff"
+  ],
+  "pixels": [
+   817968,
+   1051360,
+   940736,
+   2812896,
+   4671904,
+   168944,
+   3386784,
+   4270176,
+   3316848,
+   90096,
+   2738608,
+   4892224,
+   37984,
+   2803472
+  ],
+  "src": "clim/layers_ioaa3c_jul_overlay/fill.png"
+ },
+ "IOAA/ioaa_plate3c_wind100_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#08323a",
+   "#0c534d",
+   "#127259",
+   "#21915f",
+   "#4fae69",
+   "#8cc97a",
+   "#c2e19b",
+   "#e6efc2",
+   "#f7f4ea"
+  ],
+  "pixels": [
+   4497456,
+   2539568,
+   1935184,
+   3083808,
+   5956112,
+   5457888,
+   3178800,
+   3388976,
+   1962208
+  ],
+  "src": "clim/layers_ioaa3c_wind100_overlay/fill.png"
+ },
+ "IOAA/ioaa_plate4a_ann_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#2b0a3d",
+   "#2d5bbf",
+   "#3a3fa6",
+   "#3b7fd0",
+   "#5aa0dd",
+   "#7c0b1d",
+   "#86bfe6",
+   "#a3161c",
+   "#b5dbef",
+   "#c5311f",
+   "#dceff6",
+   "#dd5326",
+   "#ee7a2f",
+   "#f6a03e",
+   "#f6f1c4",
+   "#fbc25b",
+   "#fbe08d"
+  ],
+  "pixels": [
+   5112480,
+   1324528,
+   1576112,
+   967408,
+   760064,
+   30096,
+   723696,
+   2253888,
+   737312,
+   2777616,
+   742944,
+   1684640,
+   1262416,
+   969552,
+   748848,
+   827296,
+   818208
+  ],
+  "src": "clim/layers_ioaa4a_ann_overlay/fill.png"
+ },
+ "IOAA/ioaa_plate4a_anom_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#053061",
+   "#195898",
+   "#327db8",
+   "#5ba2cb",
+   "#67001f",
+   "#95c6df",
+   "#9e1127",
+   "#c53e3c",
+   "#c7dfed",
+   "#df755d",
+   "#e8f0f4",
+   "#f4a886",
+   "#f9ece5",
+   "#fbd2bc"
+  ],
+  "pixels": [
+   800,
+   912,
+   12848,
+   227184,
+   48,
+   694960,
+   112,
+   288,
+   1382224,
+   38192,
+   7268688,
+   389440,
+   12425168,
+   876240
+  ],
+  "src": "clim/layers_ioaa4a_anom_overlay/fill.png"
+ },
+ "IOAA/ioaa_plate4a_aug_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#2b0a3d",
+   "#2d5bbf",
+   "#3a3fa6",
+   "#3b7fd0",
+   "#5aa0dd",
+   "#7c0b1d",
+   "#86bfe6",
+   "#a3161c",
+   "#b5dbef",
+   "#c5311f",
+   "#dceff6",
+   "#dd5326",
+   "#ee7a2f",
+   "#f6a03e",
+   "#f6f1c4",
+   "#fbc25b",
+   "#fbe08d"
+  ],
+  "pixels": [
+   4872672,
+   1143056,
+   2055920,
+   808976,
+   746720,
+   91296,
+   717968,
+   2410208,
+   788192,
+   2354832,
+   819520,
+   1820304,
+   1218880,
+   976592,
+   792352,
+   842752,
+   856864
+  ],
+  "src": "clim/layers_ioaa4a_aug_overlay/fill.png"
+ },
+ "IOAA/ioaa_plate4a_feb_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#2b0a3d",
+   "#2d5bbf",
+   "#3a3fa6",
+   "#3b7fd0",
+   "#5aa0dd",
+   "#7c0b1d",
+   "#86bfe6",
+   "#a3161c",
+   "#b5dbef",
+   "#c5311f",
+   "#dceff6",
+   "#dd5326",
+   "#ee7a2f",
+   "#f6a03e",
+   "#f6f1c4",
+   "#fbc25b",
+   "#fbe08d"
+  ],
+  "pixels": [
+   4602560,
+   1597440,
+   1847280,
+   848336,
+   774864,
+   57024,
+   744944,
+   2114384,
+   726224,
+   2989024,
+   683200,
+   1661840,
+   1279184,
+   1014048,
+   713216,
+   900896,
+   762640
+  ],
+  "src": "clim/layers_ioaa4a_feb_overlay/fill.png"
+ },
+ "IOAA/ioaa_plate4b_currents_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#4a6fa5",
+   "#7c9cc6",
+   "#a9c0de",
+   "#c97a52",
+   "#d0ddee",
+   "#df9f78",
+   "#ebc3a5",
+   "#f3f6f9",
+   "#f6e3d3"
+  ],
+  "pixels": [
+   347840,
+   1234320,
+   2017584,
+   1388656,
+   2098848,
+   1095280,
+   1973680,
+   11087776,
+   2073120
+  ],
+  "src": "clim/layers_ioaa4b_currents_overlay/fill.png"
+ },
+ "IOAA/ioaa_plate4c_deep_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#08519c",
+   "#2171b5",
+   "#4292c6",
+   "#6baed6",
+   "#9ecae1",
+   "#c6dbef",
+   "#e8f1f8"
+  ],
+  "pixels": [
+   7289744,
+   7767696,
+   3933520,
+   779008,
+   565488,
+   1264560,
+   1717088
+  ],
+  "src": "clim/layers_ioaa4c_deep_overlay/fill.png"
+ },
+ "IOAA/ioaa_plate4c_fisheries_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#0f5132",
+   "#2d8b57",
+   "#69b36b",
+   "#a8d5a2",
+   "#d8ead3",
+   "#f3f0e6"
+  ],
+  "pixels": [
+   587568,
+   4829104,
+   3376032,
+   4613776,
+   9228672,
+   681952
+  ],
+  "src": "clim/layers_ioaa4c_fisheries_overlay/fill.png"
+ },
+ "IOAA/ioaa_plate4c_salinity_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#2c7fb7",
+   "#58a9b9",
+   "#800026",
+   "#88d0ba",
+   "#b50e20",
+   "#c3e7b4",
+   "#e5231e",
+   "#f0f2a5",
+   "#f3612f",
+   "#f9e185",
+   "#fd9b46",
+   "#fdc466"
+  ],
+  "pixels": [
+   81680,
+   674144,
+   10064,
+   3287792,
+   32128,
+   2340320,
+   27120,
+   6273968,
+   36896,
+   3808704,
+   1858512,
+   4885776
+  ],
+  "src": "clim/layers_ioaa4c_salinity_overlay/fill.png"
+ },
+ "IOAA/ioaa_plate5a_koppen_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#0037ff",
+   "#00465f",
+   "#007d7e",
+   "#007fff",
+   "#008032",
+   "#00c8ff",
+   "#00fdff",
+   "#21c200",
+   "#25acfc",
+   "#329632",
+   "#4b50b4",
+   "#5a78dc",
+   "#64c864",
+   "#686868",
+   "#90fb95",
+   "#963296",
+   "#989300",
+   "#aaafff",
+   "#b2b2b2",
+   "#c6fa46",
+   "#c800c8",
+   "#c9c300",
+   "#fba200",
+   "#ff00ff",
+   "#ff2200",
+   "#ff9893",
+   "#ffd85c",
+   "#fffb00"
+  ],
+  "pixels": [
+   170181,
+   12624,
+   753134,
+   108086,
+   25881,
+   978661,
+   339280,
+   81088,
+   632262,
+   10738,
+   5514,
+   19841,
+   78820,
+   3376148,
+   94347,
+   15896,
+   27420,
+   40810,
+   236631,
+   201326,
+   31588,
+   130288,
+   238529,
+   27584,
+   393371,
+   153905,
+   364566,
+   145773
+  ],
+  "src": "clim/layers_ioaa5a_koppen_overlay/fill.png"
+ },
+ "IOAA/ioaa_plate5b_groups_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#2654d6",
+   "#2caac3",
+   "#40a84e",
+   "#a6acb4",
+   "#e89e34"
+  ],
+  "pixels": [
+   910529,
+   2224932,
+   795681,
+   3612779,
+   1150371
+  ],
+  "src": "clim/layers_ioaa5b_groups_overlay/fill.png"
+ },
+ "IOAA/ioaa_plate6_biomes_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#1e7d2d",
+   "#28645c",
+   "#5fa078",
+   "#5fafcd",
+   "#6028c3",
+   "#698c9b",
+   "#73af5f",
+   "#acbe46",
+   "#b9cece",
+   "#c39e80",
+   "#de7a48",
+   "#e8c358",
+   "#e8f0f7",
+   "#f2e3a0",
+   "#f8e2bc",
+   "#fafbfc"
+  ],
+  "pixels": [
+   575242,
+   152462,
+   44596,
+   4107,
+   21285,
+   779979,
+   1049254,
+   178216,
+   168576,
+   114278,
+   247243,
+   528732,
+   7474,
+   798144,
+   649989,
+   3374715
+  ],
+  "src": "clim/layers_ioaa6_biomes_overlay/fill.png"
+ },
+ "IOAA/ioaa_plate7a_aridity_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#429296",
+   "#8ac386",
+   "#8c2d04",
+   "#d6e088",
+   "#de6e28",
+   "#f6c352"
+  ],
+  "pixels": [
+   1974143,
+   1058731,
+   23475,
+   837474,
+   345953,
+   1052993
+  ],
+  "src": "clim/layers_ioaa7a_aridity_overlay/fill.png"
+ },
+ "IOAA/ioaa_plate7a_risk_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#961d1d",
+   "#de642e",
+   "#f6b45a",
+   "#faecaa"
+  ],
+  "pixels": [
+   230504,
+   753086,
+   498775,
+   723473
+  ],
+  "src": "clim/layers_ioaa7a_risk_overlay/fill.png"
+ },
+ "IOAA/ioaa_plate7b_balance_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#184a8c",
+   "#3880b9",
+   "#6eb0ce",
+   "#783214",
+   "#a6d2de",
+   "#a85422",
+   "#ce803c",
+   "#d6eaec",
+   "#e8b068",
+   "#f6dca0",
+   "#faf0d2"
+  ],
+  "pixels": [
+   37034,
+   238149,
+   616191,
+   1818,
+   458151,
+   232195,
+   554957,
+   632062,
+   972001,
+   1176152,
+   374059
+  ],
+  "src": "clim/layers_ioaa7b_balance_overlay/fill.png"
+ },
+ "IOAA/ioaa_plate7b_frequency_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#6e1612",
+   "#b93a1e",
+   "#e27834",
+   "#f4b25c",
+   "#f8de96",
+   "#faf6d6"
+  ],
+  "pixels": [
+   178678,
+   913000,
+   1284540,
+   1358656,
+   945376,
+   612519
+  ],
+  "src": "clim/layers_ioaa7b_frequency_overlay/fill.png"
+ },
+ "IOAA/ioaa_plate8a_days_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#1e286e",
+   "#2c4e9c",
+   "#4676b9",
+   "#6ea0d2",
+   "#9cc6e3",
+   "#c3def0",
+   "#cedcea",
+   "#e2edf6",
+   "#f4f1e8",
+   "#ffffff"
+  ],
+  "pixels": [
+   117446,
+   535813,
+   532109,
+   469247,
+   246018,
+   274524,
+   45505,
+   119847,
+   2916006,
+   3437777
+  ],
+  "src": "clim/layers_ioaa8a_days_overlay/fill.png"
+ },
+ "IOAA/ioaa_plate8a_depth_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#321861",
+   "#4e348c",
+   "#6e58ac",
+   "#9080c6",
+   "#b2a8d9",
+   "#cedcea",
+   "#d2ccea",
+   "#ece8f6",
+   "#f4f1e8",
+   "#ffffff"
+  ],
+  "pixels": [
+   42781,
+   135150,
+   212179,
+   408014,
+   612445,
+   45505,
+   530244,
+   271661,
+   2998536,
+   3437777
+  ],
+  "src": "clim/layers_ioaa8a_depth_overlay/fill.png"
+ },
+ "IOAA/ioaa_plate8a_january_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#18408c",
+   "#3a74b8",
+   "#70a6d4",
+   "#a8cce6",
+   "#d6e6f2",
+   "#f4f1e8",
+   "#ffffff"
+  ],
+  "pixels": [
+   1059781,
+   176274,
+   214279,
+   181667,
+   269644,
+   3354870,
+   3437777
+  ],
+  "src": "clim/layers_ioaa8a_january_overlay/fill.png"
+ },
+ "IOAA/ioaa_plate8a_july_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#18408c",
+   "#3a74b8",
+   "#70a6d4",
+   "#a8cce6",
+   "#d6e6f2",
+   "#f4f1e8",
+   "#ffffff"
+  ],
+  "pixels": [
+   43169,
+   28929,
+   63126,
+   80235,
+   160495,
+   4880561,
+   3437777
+  ],
+  "src": "clim/layers_ioaa8a_july_overlay/fill.png"
+ },
+ "IOAA/ioaa_plate8a_snowline_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#406896",
+   "#6896b0",
+   "#96bcb9",
+   "#bc7c54",
+   "#c6d6b4",
+   "#cedcea",
+   "#deac78",
+   "#e8d6a0",
+   "#fafcff",
+   "#ffffff"
+  ],
+  "pixels": [
+   5122,
+   224266,
+   646179,
+   226721,
+   1214253,
+   45505,
+   1139900,
+   1727555,
+   27014,
+   3437777
+  ],
+  "src": "clim/layers_ioaa8a_snowline_overlay/fill.png"
+ },
+ "IOAA/ioaa_plate8b_icebergs_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#60388c",
+   "#966ebe",
+   "#ceb9e2",
+   "#edeae0",
+   "#ffffff"
+  ],
+  "pixels": [
+   1524595,
+   1620130,
+   944020,
+   173,
+   1377
+  ],
+  "src": "clim/layers_ioaa8b_icebergs_overlay/fill.png"
+ },
+ "IOAA/ioaa_plate8b_march_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#b0c4d6",
+   "#c8d6e4",
+   "#e2eaf2",
+   "#f6f9fc"
+  ],
+  "pixels": [
+   76614,
+   128573,
+   87827,
+   3320883
+  ],
+  "src": "clim/layers_ioaa8b_march_overlay/fill.png"
+ },
+ "IOAA/ioaa_plate8b_permafrost_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#3c96d2",
+   "#78468c",
+   "#b080be",
+   "#dec3e3",
+   "#ffffff"
+  ],
+  "pixels": [
+   27014,
+   139732,
+   239039,
+   178519,
+   3437777
+  ],
+  "src": "clim/layers_ioaa8b_permafrost_overlay/fill.png"
+ },
+ "IOAA/ioaa_plate8b_september_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#b0c4d6",
+   "#c8d6e4",
+   "#e2eaf2",
+   "#f6f9fc"
+  ],
+  "pixels": [
+   197700,
+   325853,
+   187214,
+   2261006
+  ],
+  "src": "clim/layers_ioaa8b_september_overlay/fill.png"
+ },
+ "IOAA/ioaa_plate9a_days_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#6e121e",
+   "#b63428",
+   "#de6e38",
+   "#f0a45a",
+   "#f8d08c",
+   "#faecc8"
+  ],
+  "pixels": [
+   894,
+   30314,
+   205580,
+   283493,
+   511139,
+   701663
+  ],
+  "src": "clim/layers_ioaa9a_days_overlay/fill.png"
+ },
+ "IOAA/ioaa_plate9a_ingredients_january_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#962c24",
+   "#c35834",
+   "#dc8850",
+   "#e8b478",
+   "#f0d6aa",
+   "#f5ecd6"
+  ],
+  "pixels": [
+   336,
+   1008,
+   17072,
+   343600,
+   413568,
+   258112
+  ],
+  "src": "clim/layers_ioaa9a_ingredients_january_overlay/fill.png"
+ },
+ "IOAA/ioaa_plate9a_ingredients_july_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#962c24",
+   "#c35834",
+   "#dc8850",
+   "#e8b478",
+   "#f0d6aa",
+   "#f5ecd6"
+  ],
+  "pixels": [
+   24544,
+   58448,
+   215504,
+   943840,
+   634512,
+   396928
+  ],
+  "src": "clim/layers_ioaa9a_ingredients_july_overlay/fill.png"
+ },
+ "IOAA/ioaa_plate9a_peak_month_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#2c54a0",
+   "#3c46aa",
+   "#4682c8",
+   "#5aaaaa",
+   "#6446aa",
+   "#64b464",
+   "#963c8c",
+   "#aac846",
+   "#c33c50",
+   "#e26432",
+   "#f0a032",
+   "#f0d23c"
+  ],
+  "pixels": [
+   14432,
+   18704,
+   95792,
+   76880,
+   119280,
+   53120,
+   158976,
+   26160,
+   131424,
+   421424,
+   302096,
+   6512
+  ],
+  "src": "clim/layers_ioaa9a_peak_month_overlay/fill.png"
+ },
+ "IOAA/ioaa_plate9a_significant_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#6e3490",
+   "#9660b2",
+   "#b992cc",
+   "#d6bee0",
+   "#ece2f0"
+  ],
+  "pixels": [
+   6866,
+   78306,
+   209023,
+   339431,
+   460664
+  ],
+  "src": "clim/layers_ioaa9a_significant_overlay/fill.png"
+ },
+ "IOAA/ioaa_plate9b_environment_january_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#5c288c",
+   "#744d9f",
+   "#865cb4",
+   "#9676bf",
+   "#ac92cc",
+   "#b4a2d2",
+   "#cec0de",
+   "#cec6e1",
+   "#e3e2ec",
+   "#e8e2ec"
+  ],
+  "pixels": [
+   1680,
+   3648,
+   12320,
+   81472,
+   81520,
+   689184,
+   185072,
+   2434336,
+   2094832,
+   202032
+  ],
+  "src": "clim/layers_ioaa9b_environment_january_overlay/fill.png"
+ },
+ "IOAA/ioaa_plate9b_environment_july_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#5c288c",
+   "#744d9f",
+   "#865cb4",
+   "#9676bf",
+   "#ac92cc",
+   "#b4a2d2",
+   "#cec0de",
+   "#cec6e1",
+   "#e3e2ec",
+   "#e8e2ec"
+  ],
+  "pixels": [
+   29360,
+   32,
+   148992,
+   14144,
+   356720,
+   197168,
+   486832,
+   2868272,
+   2197936,
+   457792
+  ],
+  "src": "clim/layers_ioaa9b_environment_july_overlay/fill.png"
+ },
+ "IOAA/ioaa_plate9b_hail_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#0c4846",
+   "#24785a",
+   "#54a26e",
+   "#8cc38c",
+   "#bedeb9",
+   "#e2f0de"
+  ],
+  "pixels": [
+   10645,
+   96597,
+   337175,
+   436721,
+   526022,
+   717462
+  ],
+  "src": "clim/layers_ioaa9b_hail_overlay/fill.png"
+ },
+ "IOAA/ioaa_plate9b_lightning_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#7680ce",
+   "#858fd3",
+   "#9664c3",
+   "#96a4dc",
+   "#a176cb",
+   "#a1aedf",
+   "#b8c3e8",
+   "#becaea",
+   "#c350aa",
+   "#c966b4",
+   "#d6def0",
+   "#d8e0f0",
+   "#e8506e",
+   "#e86681",
+   "#f7a256",
+   "#fa963c"
+  ],
+  "pixels": [
+   416421,
+   100146,
+   462006,
+   597734,
+   78957,
+   2701010,
+   400462,
+   1378104,
+   534935,
+   38550,
+   313572,
+   2359463,
+   338593,
+   2623,
+   1,
+   8161
+  ],
+  "src": "clim/layers_ioaa9b_lightning_overlay/fill.png"
+ },
+ "IOAA/ioaa_plate9b_wind_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#aa7850",
+   "#cca678",
+   "#e2ccaa",
+   "#f0e6d6"
+  ],
+  "pixels": [
+   101104,
+   805368,
+   694048,
+   1140499
+  ],
+  "src": "clim/layers_ioaa9b_wind_overlay/fill.png"
+ },
+ "IGS/age_overlay_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#2c7fb8",
+   "#41b6c4",
+   "#4dac26",
+   "#5e3c99",
+   "#91cf60",
+   "#d7191c",
+   "#d9ef8b",
+   "#f46d43",
+   "#fdae61",
+   "#fee08b"
+  ],
+  "pixels": [
+   188224,
+   462592,
+   1047808,
+   487936,
+   1736576,
+   2662720,
+   2324672,
+   2698048,
+   4581632,
+   3601088
+  ],
+  "src": "layers_age_overlay/heat.png"
+ },
+ "IGS/bas_drain_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#80b1d3",
+   "#8dd3c7",
+   "#bebada",
+   "#d9d9d9",
+   "#fb8072",
+   "#fdb462",
+   "#ffffb3"
+  ],
+  "pixels": [
+   615700,
+   848720,
+   30948,
+   761704,
+   1847656,
+   108500,
+   875132
+  ],
+  "src": "layers_bas_drain/heat_overlay.png"
+ },
+ "IGS/bas_overlay_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#8c7259",
+   "#9fc5e8",
+   "#a2c4c9",
+   "#b4a7d6",
+   "#b6d7a8",
+   "#c9daf8",
+   "#cfe2f3",
+   "#d0e0e3",
+   "#d5a6bd",
+   "#d9d2e9",
+   "#d9ead3",
+   "#e6b8af",
+   "#ead1dc",
+   "#edeae2",
+   "#f4cccc",
+   "#f6b26b",
+   "#f9cb9c",
+   "#fce5cd",
+   "#ffe599",
+   "#fff2cc",
+   "#ffffff"
+  ],
+  "pixels": [
+   105860,
+   39864,
+   40876,
+   54424,
+   53396,
+   37656,
+   78392,
+   97100,
+   64932,
+   46800,
+   108244,
+   54008,
+   78200,
+   3571900,
+   225940,
+   35940,
+   53960,
+   123664,
+   52400,
+   165204,
+   3374816
+  ],
+  "src": "layers_bas_overlay/heat.png"
+ },
+ "IGS/bas_regime_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#2f5aa8",
+   "#3f9a5a",
+   "#7fb3e6",
+   "#a8d08d",
+   "#c9a227",
+   "#e07b39",
+   "#e9e0cf"
+  ],
+  "pixels": [
+   11200,
+   2084580,
+   89428,
+   523916,
+   76924,
+   901660,
+   1400652
+  ],
+  "src": "layers_bas_regime/heat_overlay.png"
+ },
+ "IGS/bas_runoff_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#1f5c9c",
+   "#4b9ac4",
+   "#86c6d3",
+   "#bfe0c9",
+   "#e8f1c4",
+   "#fde3b5",
+   "#fff7e6"
+  ],
+  "pixels": [
+   104788,
+   346564,
+   725024,
+   776564,
+   1059364,
+   875180,
+   1200876
+  ],
+  "src": "layers_bas_runoff/heat_overlay.png"
+ },
+ "IGS/bathy_geo_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#2b2b6e",
+   "#5b8fbf",
+   "#7fb9d9",
+   "#9fd3ea",
+   "#b5562f",
+   "#c9c4e6",
+   "#cfeefa",
+   "#e7d27d",
+   "#e8a07a"
+  ],
+  "pixels": [
+   205032,
+   13089672,
+   9872,
+   1027020,
+   140592,
+   2066232,
+   2874056,
+   3139664,
+   984684
+  ],
+  "src": "layers_bathy_geo/heat_overlay.png"
+ },
+ "IGS/bathy_grad_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#08306b",
+   "#1764ab",
+   "#4a98c9",
+   "#94c4df",
+   "#d0e1f2",
+   "#f7fbff"
+  ],
+  "pixels": [
+   255776,
+   875152,
+   1756940,
+   1750672,
+   3092520,
+   15805764
+  ],
+  "src": "layers_bathy_grad/heat_overlay.png"
+ },
+ "IGS/bathy_overlay_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#0d2851",
+   "#143b72",
+   "#1b4f8d",
+   "#2465a6",
+   "#2f7bbb",
+   "#3f92cc",
+   "#55a9da",
+   "#73bfe6",
+   "#94d2ef",
+   "#b6e3f6",
+   "#d6f1fb"
+  ],
+  "pixels": [
+   10292,
+   13472,
+   126220,
+   5696016,
+   8033368,
+   4031092,
+   778668,
+   636684,
+   687924,
+   555528,
+   2967560
+  ],
+  "src": "layers_bathy_overlay/heat.png"
+ },
+ "IGS/bathy_res_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#2166ac",
+   "#67a9cf",
+   "#b2182b",
+   "#d1e5f0",
+   "#ef8a62",
+   "#f7f7f7",
+   "#fddbc7"
+  ],
+  "pixels": [
+   73556,
+   255820,
+   755536,
+   2150056,
+   586480,
+   10539212,
+   2339396
+  ],
+  "src": "layers_bathy_res/heat_overlay.png"
+ },
+ "IGS/coal_overlay_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#1f1f1f",
+   "#5a4636",
+   "#9c6b3c",
+   "#c9a66b",
+   "#dbeaf4",
+   "#f7f4ed",
+   "#ffffff"
+  ],
+  "pixels": [
+   57688,
+   80236,
+   133460,
+   26712,
+   23535112,
+   4791976,
+   3374816
+  ],
+  "src": "layers_coal_overlay/heat.png"
+ },
+ "IGS/fl_growth_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#8c2d04",
+   "#d94801",
+   "#f16913",
+   "#fdae6b"
+  ],
+  "pixels": [
+   16784,
+   94384,
+   38252,
+   5160
+  ],
+  "src": "layers_fl_growth/heat_overlay.png"
+ },
+ "IGS/fl_overlay_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#1d4f9c",
+   "#7b3fa0",
+   "#9fc9ee",
+   "#d4bde6",
+   "#f2efe8",
+   "#ffffff"
+  ],
+  "pixels": [
+   219156,
+   14400,
+   188700,
+   15072,
+   4651032,
+   3374816
+  ],
+  "src": "layers_fl_overlay/heat.png"
+ },
+ "IGS/fl_surge_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#800026",
+   "#e31a1c",
+   "#fd8d3c",
+   "#fecc5c"
+  ],
+  "pixels": [
+   304,
+   9512,
+   382428,
+   812964
+  ],
+  "src": "layers_fl_surge/heat_overlay.png"
+ },
+ "IGS/fl_type_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#2e8b57",
+   "#4fa3d9",
+   "#7b3fa0",
+   "#c0392b",
+   "#d9822b",
+   "#f0b13b"
+  ],
+  "pixels": [
+   106456,
+   27424,
+   29940,
+   47200,
+   27220,
+   199088
+  ],
+  "src": "layers_fl_type/heat_overlay.png"
+ },
+ "IGS/flt_fpga_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#3b6fb6",
+   "#8f1717",
+   "#9cc3e4",
+   "#cf3e1f",
+   "#ec7a2c",
+   "#f9b25a",
+   "#fde0a1"
+  ],
+  "pixels": [
+   324404,
+   108652,
+   2504720,
+   8052,
+   968984,
+   1134524,
+   39024
+  ],
+  "src": "layers_flt_fpga/heat_overlay.png"
+ },
+ "IGS/flt_surf_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#62101a",
+   "#8cc7c4",
+   "#a01c1c",
+   "#b3dae9",
+   "#b9de95",
+   "#d23a22",
+   "#dceef6",
+   "#ec6d2b",
+   "#eef08c",
+   "#f7a643",
+   "#f9d35e"
+  ],
+  "pixels": [
+   14504,
+   1128436,
+   35428,
+   2576292,
+   669212,
+   64104,
+   10756,
+   115676,
+   279204,
+   76716,
+   118032
+  ],
+  "src": "layers_flt_surf/heat_overlay.png"
+ },
+ "IGS/flt_vs30_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#2e86c1",
+   "#3f51b5",
+   "#4fb3bf",
+   "#6a1b9a",
+   "#8fce8a",
+   "#9c3b2c",
+   "#d9733f",
+   "#e3e37a",
+   "#f2b45a"
+  ],
+  "pixels": [
+   375632,
+   411184,
+   263796,
+   122728,
+   448488,
+   324404,
+   2504720,
+   308720,
+   328688
+  ],
+  "src": "layers_flt_vs30/heat_overlay.png"
+ },
+ "IGS/geo_overlay_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#34b2c9",
+   "#7fa89f",
+   "#7fcbb2",
+   "#8ccd57",
+   "#9fbf8f",
+   "#a8443a",
+   "#b7d77a",
+   "#bfe4f6",
+   "#c9dfe2",
+   "#d65d97",
+   "#d9466f",
+   "#e3ddcc",
+   "#e8604c",
+   "#f5b870",
+   "#f6b8c6",
+   "#f6dc8a",
+   "#f9f97f",
+   "#fda75f",
+   "#ffd24d",
+   "#ffe619",
+   "#fff4b8",
+   "#ffffff"
+  ],
+  "pixels": [
+   545900,
+   867408,
+   237312,
+   4771616,
+   118688,
+   37764,
+   317752,
+   75396,
+   506944,
+   69028,
+   132872,
+   3974720,
+   39876,
+   359664,
+   1273788,
+   129576,
+   655744,
+   8173052,
+   390448,
+   5438924,
+   502672,
+   3380856
+  ],
+  "src": "layers_geo_overlay/units.png"
+ },
+ "IGS/geot_overlay_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#c8321f",
+   "#dbeaf4",
+   "#f39a4c",
+   "#fbd9a0",
+   "#fbf3e4",
+   "#ffffff"
+  ],
+  "pixels": [
+   303256,
+   23536824,
+   2630592,
+   1969624,
+   184888,
+   3374816
+  ],
+  "src": "layers_geot_overlay/heat.png"
+ },
+ "IGS/gf_eq_landslide_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#8c1d2e",
+   "#d3473c",
+   "#f08a5d",
+   "#f9c08e",
+   "#fde3c8"
+  ],
+  "pixels": [
+   1548,
+   35508,
+   57204,
+   96592,
+   186148
+  ],
+  "src": "layers_gf_eq_landslide/heat_overlay.png"
+ },
+ "IGS/gf_liquefaction_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#08519c",
+   "#3182bd",
+   "#6baed6",
+   "#9ecae1",
+   "#deebf7"
+  ],
+  "pixels": [
+   56520,
+   48020,
+   48088,
+   83828,
+   120296
+  ],
+  "src": "layers_gf_liquefaction/heat_overlay.png"
+ },
+ "IGS/gf_overlay_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#9e1a1a",
+   "#e8552f",
+   "#fdae61",
+   "#fee391"
+  ],
+  "pixels": [
+   117652,
+   179536,
+   445960,
+   999760
+  ],
+  "src": "layers_gf_overlay/heat.png"
+ },
+ "IGS/gf_subsidence_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#c994c7",
+   "#d4b9da",
+   "#df65b0",
+   "#efe3f0"
+  ],
+  "pixels": [
+   15596,
+   188120,
+   376,
+   124740
+  ],
+  "src": "layers_gf_subsidence/heat_overlay.png"
+ },
+ "IGS/gl_active_layer_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#9b2f12",
+   "#d55a2c",
+   "#ee8d5a",
+   "#f7c19c",
+   "#fde9d9"
+  ],
+  "pixels": [
+   312,
+   26856,
+   558052,
+   66324,
+   35844
+  ],
+  "src": "layers_gl_active_layer/heat_overlay.png"
+ },
+ "IGS/gl_ground_ice_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#2f7f53",
+   "#9cc5a1",
+   "#e7f0e8"
+  ],
+  "pixels": [
+   536,
+   309636,
+   377216
+  ],
+  "src": "layers_gl_ground_ice/heat_overlay.png"
+ },
+ "IGS/gl_lgm_thk_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#1f5c99",
+   "#4f8fc7",
+   "#8fbbe0",
+   "#c3dbef",
+   "#e8f1fa"
+  ],
+  "pixels": [
+   864248,
+   1267512,
+   1685836,
+   852924,
+   924296
+  ],
+  "src": "layers_gl_lgm_thk/heat_overlay.png"
+ },
+ "IGS/gl_overlay_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#3f2a7a",
+   "#59b7d1",
+   "#6a51a3",
+   "#8cc6ea",
+   "#9e9ac8",
+   "#d4d0ea",
+   "#ffffff"
+  ],
+  "pixels": [
+   139732,
+   17756,
+   235448,
+   4208,
+   172216,
+   139992,
+   95344
+  ],
+  "src": "layers_gl_overlay/heat.png"
+ },
+ "IGS/grav_overlay_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#053061",
+   "#2166ac",
+   "#4393c3",
+   "#67001f",
+   "#92c5de",
+   "#b2182b",
+   "#d1e5f0",
+   "#d6604d",
+   "#f4a582",
+   "#f7f7f7",
+   "#fddbc7"
+  ],
+  "pixels": [
+   70452,
+   112444,
+   387512,
+   11956,
+   2801388,
+   100432,
+   7329584,
+   361496,
+   1575860,
+   12809156,
+   6439720
+  ],
+  "src": "layers_grav_overlay/heat.png"
+ },
+ "IGS/gw_overlay_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#1b5a99",
+   "#2f7124",
+   "#3d87c3",
+   "#57a040",
+   "#72b1da",
+   "#88c36c",
+   "#8a5a2b",
+   "#acd3ec",
+   "#ba844c",
+   "#badca2",
+   "#d9ae7a",
+   "#dcedf8",
+   "#e3f1da",
+   "#ecd3ae",
+   "#f6ebd9",
+   "#ffffff"
+  ],
+  "pixels": [
+   176252,
+   203612,
+   392616,
+   285520,
+   348748,
+   251912,
+   37404,
+   234800,
+   342356,
+   135796,
+   762740,
+   157644,
+   152340,
+   703016,
+   903604,
+   3374816
+  ],
+  "src": "layers_gw_overlay/heat.png"
+ },
+ "IGS/gw_percap_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#2166ac",
+   "#67a9cf",
+   "#b2182b",
+   "#d1e5f0",
+   "#ef8a62",
+   "#fddbc7"
+  ],
+  "pixels": [
+   22344,
+   201840,
+   862028,
+   152960,
+   401624,
+   887296
+  ],
+  "src": "layers_gw_percap/heat_overlay.png"
+ },
+ "IGS/gw_rech_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#1c5d9e",
+   "#4895cc",
+   "#8cc2e4",
+   "#c9e2f2",
+   "#f2f2f2"
+  ],
+  "pixels": [
+   418308,
+   1025212,
+   1373280,
+   1146660,
+   1124900
+  ],
+  "src": "layers_gw_rech/heat_overlay.png"
+ },
+ "IGS/gw_trans_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#1b9e77",
+   "#1f78b4",
+   "#377eb8",
+   "#4daf4a",
+   "#66a61e",
+   "#7570b3",
+   "#984ea3",
+   "#a65628",
+   "#a6761d",
+   "#e41a1c",
+   "#e6ab02",
+   "#e7298a",
+   "#f781bf",
+   "#ff7f00"
+  ],
+  "pixels": [
+   33832,
+   20616,
+   133380,
+   138760,
+   65996,
+   39008,
+   44712,
+   79936,
+   8604,
+   221696,
+   8584,
+   41784,
+   10348,
+   48480
+  ],
+  "src": "layers_gw_trans/heat_overlay.png"
+ },
+ "IGS/hf_overlay_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#4575b4",
+   "#74add1",
+   "#a50026",
+   "#abd9e9",
+   "#d73027",
+   "#e0f3f8",
+   "#f46d43",
+   "#fdae61",
+   "#fee090"
+  ],
+  "pixels": [
+   533031,
+   10067459,
+   1846749,
+   6360715,
+   1423102,
+   3440450,
+   1868839,
+   2378135,
+   4081520
+  ],
+  "src": "layers_hf_overlay/heat.png"
+ },
+ "IGS/hp_basins_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#08519c",
+   "#3182bd",
+   "#6baed6",
+   "#9ecae1",
+   "#c6dbef",
+   "#eef3f8"
+  ],
+  "pixels": [
+   268700,
+   85388,
+   226604,
+   95968,
+   169756,
+   644208
+  ],
+  "src": "layers_hp_basins/heat_overlay.png"
+ },
+ "IGS/hp_overlay_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#1a3d84",
+   "#2166a0",
+   "#3592ab",
+   "#5db5a8",
+   "#8fcca0",
+   "#bfe0a4",
+   "#e4eec4",
+   "#f7f4e8"
+  ],
+  "pixels": [
+   63180,
+   211276,
+   375996,
+   565652,
+   782340,
+   609332,
+   750944,
+   1729640
+  ],
+  "src": "layers_hp_overlay/heat.png"
+ },
+ "IGS/hp_pumped_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#b30000",
+   "#fc8d59",
+   "#fdd49e"
+  ],
+  "pixels": [
+   314496,
+   308284,
+   791464
+  ],
+  "src": "layers_hp_pumped/heat_overlay.png"
+ },
+ "IGS/hydro_overlay_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#1d5fa8",
+   "#2f8c3e",
+   "#5b9bd5",
+   "#9fd39a",
+   "#b3d1ee",
+   "#b78d64",
+   "#dbeaf4",
+   "#e8cfa9",
+   "#f7f4ed",
+   "#ffffff"
+  ],
+  "pixels": [
+   1055060,
+   182364,
+   533812,
+   427808,
+   100332,
+   306948,
+   23536824,
+   2374504,
+   107532,
+   3374816
+  ],
+  "src": "layers_hydro_overlay/heat.png"
+ },
+ "IGS/lab_mantle_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#00441b",
+   "#006d2c",
+   "#31a354",
+   "#74c476",
+   "#c7e9c0",
+   "#f7fcf5"
+  ],
+  "pixels": [
+   47820,
+   1896460,
+   6288252,
+   14753488,
+   6601428,
+   2412552
+  ],
+  "src": "layers_lab_mantle/heat_overlay.png"
+ },
+ "IGS/lab_overlay_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#3e6fb8",
+   "#66c2a5",
+   "#9e0142",
+   "#abdda4",
+   "#d53e4f",
+   "#e6f598",
+   "#f46d43",
+   "#fdae61",
+   "#fee08b",
+   "#ffffbf"
+  ],
+  "pixels": [
+   502600,
+   833148,
+   1330380,
+   2756292,
+   5267612,
+   2758904,
+   9395772,
+   5502476,
+   1904544,
+   1748272
+  ],
+  "src": "layers_lab_overlay/heat.png"
+ },
+ "IGS/lab_t100_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#a63603",
+   "#e6550d",
+   "#fd8d3c",
+   "#fdd0a2",
+   "#fff5eb"
+  ],
+  "pixels": [
+   21692460,
+   634968,
+   1907504,
+   2608532,
+   5156536
+  ],
+  "src": "layers_lab_t100/heat_overlay.png"
+ },
+ "IGS/lab_te_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#756bb1",
+   "#9e9ac8",
+   "#bcbddc",
+   "#dadaeb",
+   "#fcfbfd"
+  ],
+  "pixels": [
+   935512,
+   5904292,
+   12055364,
+   9653272,
+   3451560
+  ],
+  "src": "layers_lab_te/heat_overlay.png"
+ },
+ "IGS/lc_dens_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#b30000",
+   "#e34a33",
+   "#fc8d59",
+   "#fdbb84",
+   "#fdd49e",
+   "#fee8c8",
+   "#fff7ec"
+  ],
+  "pixels": [
+   15792,
+   43348,
+   233696,
+   433076,
+   1084940,
+   583772,
+   2598392
+  ],
+  "src": "layers_lc_dens/heat_overlay.png"
+ },
+ "IGS/lc_foot_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#1a9850",
+   "#91cf60",
+   "#d73027",
+   "#d9ef8b",
+   "#fc8d59",
+   "#fee08b"
+  ],
+  "pixels": [
+   2582804,
+   280772,
+   104268,
+   598524,
+   869536,
+   557112
+  ],
+  "src": "layers_lc_foot/heat_overlay.png"
+ },
+ "IGS/lc_overlay_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#0f5b2a",
+   "#2d7d6c",
+   "#476ba1",
+   "#68ab5f",
+   "#6ca2bf",
+   "#ab6c28",
+   "#b3aea3",
+   "#b5c58f",
+   "#c7c9a0",
+   "#ccb879",
+   "#d6262b",
+   "#dcd939",
+   "#e4e2bf",
+   "#e6eefb"
+  ],
+  "pixels": [
+   383856,
+   793560,
+   75360,
+   205428,
+   293280,
+   873200,
+   149196,
+   462928,
+   81664,
+   437188,
+   15156,
+   556196,
+   741364,
+   3470160
+  ],
+  "src": "layers_lc_overlay/heat.png"
+ },
+ "IGS/lc_tree_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#00441b",
+   "#238b45",
+   "#74c476",
+   "#c7e9c0",
+   "#f7fcf5"
+  ],
+  "pixels": [
+   1227600,
+   574072,
+   603924,
+   742732,
+   1844688
+  ],
+  "src": "layers_lc_tree/heat_overlay.png"
+ },
+ "IGS/lw_frac_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#00663f",
+   "#2a9d77",
+   "#66c2a4",
+   "#a8dcb5",
+   "#d8f0c8",
+   "#f7fcf0"
+  ],
+  "pixels": [
+   176812,
+   381916,
+   672152,
+   711156,
+   727792,
+   5868756
+  ],
+  "src": "layers_lw_frac/heat_overlay.png"
+ },
+ "IGS/lw_origin_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#1f4e9e",
+   "#2ba39a",
+   "#4fb0e8",
+   "#7c63b8",
+   "#c2392b",
+   "#e3a33a"
+  ],
+  "pixels": [
+   31876,
+   184,
+   13184,
+   308,
+   564,
+   29244
+  ],
+  "src": "layers_lw_origin/heat_overlay.png"
+ },
+ "IGS/lw_overlay_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#1f4e9e",
+   "#1f7a6b",
+   "#2ba39a",
+   "#4aa36f",
+   "#4fb0e8",
+   "#6b4f2a",
+   "#7c63b8",
+   "#9ccf6a",
+   "#c2392b",
+   "#e3a33a",
+   "#e3b04b",
+   "#e7a6c8",
+   "#f2efe8",
+   "#ffffff"
+  ],
+  "pixels": [
+   31876,
+   8476,
+   184,
+   71288,
+   13184,
+   152180,
+   308,
+   69064,
+   564,
+   29244,
+   5480,
+   2152,
+   4779720,
+   3374816
+  ],
+  "src": "layers_lw_overlay/heat.png"
+ },
+ "IGS/lw_peat_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#3a2410",
+   "#6b4a24",
+   "#a77e4b",
+   "#d8b98a",
+   "#f6eddc"
+  ],
+  "pixels": [
+   188904,
+   128344,
+   205276,
+   257620,
+   206960
+  ],
+  "src": "layers_lw_peat/heat_overlay.png"
+ },
+ "IGS/mag_overlay_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#08306b",
+   "#2171b5",
+   "#67000d",
+   "#6baed6",
+   "#c6dbef",
+   "#cb181d",
+   "#f7f7f7",
+   "#fb6a4a",
+   "#fcbba1"
+  ],
+  "pixels": [
+   241668,
+   2672580,
+   244084,
+   4812452,
+   5631976,
+   1700764,
+   5731144,
+   5927100,
+   5038232
+  ],
+  "src": "layers_mag_overlay/heat.png"
+ },
+ "IGS/mh_dominant_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#1d4f9c",
+   "#2c7fb8",
+   "#41ab5d",
+   "#7b3294",
+   "#a6611a",
+   "#d7301f"
+  ],
+  "pixels": [
+   575736,
+   62920,
+   26648,
+   794596,
+   562700,
+   19960
+  ],
+  "src": "layers_mh_dominant/heat_overlay.png"
+ },
+ "IGS/mh_exposed_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#a50f15",
+   "#de2d26",
+   "#fb6a4a",
+   "#fc9272",
+   "#fcbba1",
+   "#fee5d9"
+  ],
+  "pixels": [
+   5420,
+   19912,
+   142928,
+   163764,
+   94184,
+   458356
+  ],
+  "src": "layers_mh_exposed/heat_overlay.png"
+ },
+ "IGS/mh_nhigh_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#54278f",
+   "#756bb1",
+   "#9e9ac8",
+   "#cbc9e2",
+   "#f2f0f7"
+  ],
+  "pixels": [
+   124,
+   5468,
+   122052,
+   640640,
+   4271612
+  ],
+  "src": "layers_mh_nhigh/heat_overlay.png"
+ },
+ "IGS/mh_overlay_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#800026",
+   "#e31a1c",
+   "#fd8d3c",
+   "#fed976",
+   "#ffffcc",
+   "#ffffff"
+  ],
+  "pixels": [
+   332000,
+   552564,
+   875272,
+   1076976,
+   2251548,
+   3374816
+  ],
+  "src": "layers_mh_overlay/heat.png"
+ },
+ "IGS/min_overlay_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#9fb8e0",
+   "#a8cc9c",
+   "#b9d7ea",
+   "#bdbdbd",
+   "#c99aa8",
+   "#c9a8dd",
+   "#cfdc8e",
+   "#dbeaf4",
+   "#e8b98a",
+   "#ec9ec8",
+   "#f0a88f",
+   "#f3d46b",
+   "#f7f4ed",
+   "#ffffff"
+  ],
+  "pixels": [
+   211164,
+   164504,
+   127448,
+   91048,
+   218808,
+   239096,
+   30952,
+   23536824,
+   273564,
+   128872,
+   323112,
+   599900,
+   2679892,
+   3374816
+  ],
+  "src": "layers_min_overlay/heat.png"
+ },
+ "IGS/moho_overlay_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#1d91c0",
+   "#225ea8",
+   "#253494",
+   "#3d0a3a",
+   "#40237d",
+   "#41b6c4",
+   "#6a1b6e",
+   "#7fcdbb",
+   "#c7e9b4",
+   "#edf8b1",
+   "#ffffd9"
+  ],
+  "pixels": [
+   908124,
+   2536724,
+   2301864,
+   143772,
+   1435644,
+   676388,
+   1077972,
+   1151476,
+   2189472,
+   466384,
+   19112180
+  ],
+  "src": "layers_moho_overlay/heat.png"
+ },
+ "IGS/oil_overlay_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#d6d6d6",
+   "#d9a35f",
+   "#dbeaf4",
+   "#f1d5a6",
+   "#f7f4ed",
+   "#ffffff"
+  ],
+  "pixels": [
+   154452,
+   1332352,
+   22917776,
+   45676,
+   4175004,
+   3374740
+  ],
+  "src": "layers_oil_overlay/heat.png"
+ },
+ "IGS/paleo_100_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#a5704a",
+   "#a9c77e",
+   "#b3dcef",
+   "#dccb92"
+  ],
+  "pixels": [
+   752020,
+   2628156,
+   5259328,
+   1684480
+  ],
+  "src": "layers_paleo_100/heat_overlay.png"
+ },
+ "IGS/paleo_300_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#a5704a",
+   "#a9c77e",
+   "#b3dcef",
+   "#dccb92",
+   "#ffffff"
+  ],
+  "pixels": [
+   665484,
+   2723600,
+   4789712,
+   691208,
+   3198920
+  ],
+  "src": "layers_paleo_300/heat_overlay.png"
+ },
+ "IGS/paleo_50_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#a5704a",
+   "#a9c77e",
+   "#b3dcef",
+   "#dccb92",
+   "#ffffff"
+  ],
+  "pixels": [
+   777136,
+   2861480,
+   5491944,
+   2000400,
+   677248
+  ],
+  "src": "layers_paleo_50/heat_overlay.png"
+ },
+ "IGS/paleo_overlay_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#a5704a",
+   "#a9c77e",
+   "#b3dcef",
+   "#dccb92"
+  ],
+  "pixels": [
+   544884,
+   4733860,
+   4695808,
+   1751120
+  ],
+  "src": "layers_paleo_overlay/heat.png"
+ },
+ "IGS/ph_overlay_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#97bdcb",
+   "#a6c38a",
+   "#a8d2e2",
+   "#b1a4c8",
+   "#b5e2f4",
+   "#b9d89a",
+   "#c5b7df",
+   "#c6b06f",
+   "#c7eaa6",
+   "#cc8a67",
+   "#d4c5f0",
+   "#dcc47c",
+   "#e39a73",
+   "#e6b3c6",
+   "#edd385",
+   "#f5a67c",
+   "#f9c1d5",
+   "#ffffff"
+  ],
+  "pixels": [
+   242480,
+   179240,
+   387748,
+   706248,
+   349096,
+   27596,
+   233828,
+   312704,
+   23576,
+   607384,
+   701044,
+   236272,
+   493636,
+   55156,
+   340120,
+   45232,
+   142372,
+   3379444
+  ],
+  "src": "layers_ph_overlay/heat.png"
+ },
+ "IGS/prov_overlay_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#7fb2d9",
+   "#8fa4c9",
+   "#a9cde8",
+   "#b5d47a",
+   "#b8433e",
+   "#bfe4f6",
+   "#c9b06e",
+   "#d4e6f4",
+   "#d5dce1",
+   "#e7a1c4",
+   "#f2d43c",
+   "#f3e4b0",
+   "#f4a26a",
+   "#fbd0c8",
+   "#ffffff"
+  ],
+  "pixels": [
+   2102388,
+   880400,
+   7590884,
+   350440,
+   41712,
+   76896,
+   1035216,
+   7235132,
+   4038112,
+   1428908,
+   76244,
+   532196,
+   586788,
+   2650276,
+   3374408
+  ],
+  "src": "layers_prov_overlay/units.png"
+ },
+ "IGS/sed_overlay_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#4d1a03",
+   "#782a05",
+   "#a23b07",
+   "#c8500c",
+   "#e66a17",
+   "#f88d2e",
+   "#fdb150",
+   "#fdd27a",
+   "#fee6a3",
+   "#fff5cf",
+   "#fffff2"
+  ],
+  "pixels": [
+   68640,
+   207172,
+   807640,
+   1308112,
+   1010908,
+   1780968,
+   3498912,
+   7012812,
+   10204564,
+   5081668,
+   1018604
+  ],
+  "src": "layers_sed_overlay/heat.png"
+ },
+ "IGS/sf_depth_bedrock_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#543005",
+   "#8c510a",
+   "#bf812d",
+   "#dfc27d",
+   "#f6e8c3"
+  ],
+  "pixels": [
+   77932,
+   2210912,
+   1438076,
+   885844,
+   396580
+  ],
+  "src": "layers_sf_depth_bedrock/heat_overlay.png"
+ },
+ "IGS/sf_karst_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#3e8ed0",
+   "#8fbde3",
+   "#c0504d",
+   "#d9a3d8"
+  ],
+  "pixels": [
+   133452,
+   38876,
+   77640,
+   49608
+  ],
+  "src": "layers_sf_karst/heat_overlay.png"
+ },
+ "IGS/sf_overlay_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#a9dccf",
+   "#aebfe2",
+   "#bfe0ec",
+   "#c9a98a",
+   "#d3e2f3",
+   "#ddd6ce",
+   "#e0806c",
+   "#e9d6a4",
+   "#f0b75b",
+   "#f4cf86",
+   "#fff3a8",
+   "#ffffff"
+  ],
+  "pixels": [
+   198836,
+   1144812,
+   25788,
+   1248484,
+   197228,
+   1072696,
+   46764,
+   427628,
+   70848,
+   137708,
+   517544,
+   3374840
+  ],
+  "src": "layers_sf_overlay/heat.png"
+ },
+ "IGS/sf_quat_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#006d2c",
+   "#31a354",
+   "#74c476",
+   "#a1d99b",
+   "#e5f5e0"
+  ],
+  "pixels": [
+   77940,
+   668276,
+   1213472,
+   769460,
+   547624
+  ],
+  "src": "layers_sf_quat/heat_overlay.png"
+ },
+ "IGS/shk_overlay_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#62101a",
+   "#65101a",
+   "#6d121a",
+   "#71131a",
+   "#7d151a",
+   "#84161b",
+   "#8cc7c4",
+   "#8ec8c1",
+   "#8ec8c6",
+   "#90191b",
+   "#93caca",
+   "#94191b",
+   "#94cbbb",
+   "#95cbcd",
+   "#97ccb8",
+   "#9c1b1b",
+   "#9dcfd4",
+   "#9fd1af",
+   "#a01c1c",
+   "#a1d1d8",
+   "#a31d1c",
+   "#a3d2ae",
+   "#a5d3a9",
+   "#a9211d",
+   "#a9d5df",
+   "#abd6e2",
+   "#ac231d",
+   "#add8a0",
+   "#b0d8e6",
+   "#b0d99d",
+   "#b2dae9",
+   "#b3dae8",
+   "#b3dae9",
+   "#b5291e",
+   "#b5dbe9",
+   "#b6dc97",
+   "#b72c1f",
+   "#b8de94",
+   "#b8de95",
+   "#b9de94",
+   "#badd9c",
+   "#baddeb",
+   "#bc2c1f",
+   "#bcdf94",
+   "#bddeec",
+   "#bddfec",
+   "#c2e193",
+   "#c4e2ee",
+   "#c53220",
+   "#c6e292",
+   "#c83420",
+   "#cae5f0",
+   "#cd3d22",
+   "#ce3821",
+   "#d0e591",
+   "#d1e9f2",
+   "#d23922",
+   "#d23a22",
+   "#d33d22",
+   "#d3e692",
+   "#d4e692",
+   "#d4eaf3",
+   "#d64323",
+   "#d6e88f",
+   "#d84624",
+   "#d9ecf5",
+   "#db4d25",
+   "#dbeef6",
+   "#dcedf6",
+   "#dceef5",
+   "#dceef6",
+   "#dd5025",
+   "#dd5426",
+   "#e05627",
+   "#e0eb8e",
+   "#e25927",
+   "#e4ec8d",
+   "#e56028",
+   "#e76329",
+   "#ea692a",
+   "#eaee8c",
+   "#ec6d2a",
+   "#ec6d2b",
+   "#ec702c",
+   "#ee772f",
+   "#ee7b30",
+   "#ee7b31",
+   "#ee7e32",
+   "#eeee89",
+   "#eef08c",
+   "#ef8336",
+   "#ef8637",
+   "#f08234",
+   "#f08535",
+   "#f08837",
+   "#f0dd79",
+   "#f0e07b",
+   "#f0e57e",
+   "#f0e880",
+   "#f0ea83",
+   "#f1913c",
+   "#f28d38",
+   "#f2903a",
+   "#f2d871",
+   "#f2da72",
+   "#f2e076",
+   "#f2e377",
+   "#f2e57a",
+   "#f4973c",
+   "#f4973d",
+   "#f49b3e",
+   "#f4a042",
+   "#f4b855",
+   "#f4dd6f",
+   "#f4df72",
+   "#f5a343",
+   "#f5a645",
+   "#f5b14c",
+   "#f5b652",
+   "#f5b951",
+   "#f5bf57",
+   "#f5c05a",
+   "#f5d164",
+   "#f6a241",
+   "#f6a643",
+   "#f6b34c",
+   "#f6bd52",
+   "#f6cd5f",
+   "#f6d061",
+   "#f6d564",
+   "#f6d866",
+   "#f6da69",
+   "#f7a643",
+   "#f7a844",
+   "#f7ae48",
+   "#f7b149",
+   "#f7b64d",
+   "#f7b94e",
+   "#f7bb50",
+   "#f7bb51",
+   "#f7c455",
+   "#f7cc5b",
+   "#f8bf52",
+   "#f8c253",
+   "#f8c757",
+   "#f8ca58",
+   "#f8d05c",
+   "#f8d35e",
+   "#f8d460",
+   "#f9d35e"
+  ],
+  "pixels": [
+   21028,
+   598,
+   1196,
+   1664,
+   738,
+   598,
+   6605714,
+   14250,
+   19051,
+   1664,
+   38102,
+   1476,
+   28500,
+   65294,
+   45962,
+   738,
+   18953,
+   14185,
+   251548,
+   19051,
+   4705,
+   29,
+   14250,
+   9410,
+   65294,
+   37906,
+   11692,
+   45962,
+   18953,
+   28370,
+   2098891,
+   1049412,
+   1049413,
+   4991,
+   16332,
+   14185,
+   2,
+   135351,
+   135352,
+   270703,
+   58,
+   32664,
+   4705,
+   14495,
+   19848,
+   35792,
+   28990,
+   16240,
+   11692,
+   46144,
+   9982,
+   16332,
+   4,
+   4991,
+   14468,
+   55640,
+   61591,
+   184773,
+   7957,
+   24,
+   5,
+   32480,
+   15914,
+   14495,
+   23064,
+   16240,
+   18,
+   13583,
+   77308,
+   680042,
+   2089343,
+   9081,
+   2,
+   7957,
+   46144,
+   18,
+   28936,
+   23064,
+   18162,
+   9081,
+   14468,
+   194404,
+   194404,
+   12965,
+   25930,
+   15521,
+   22245,
+   270,
+   14742,
+   622848,
+   270,
+   288,
+   36,
+   10986,
+   2319,
+   26,
+   26,
+   26,
+   44738,
+   29484,
+   286,
+   12965,
+   36,
+   23,
+   1,
+   874,
+   13666,
+   2,
+   9418,
+   28348,
+   21972,
+   270,
+   26,
+   2,
+   14742,
+   4638,
+   286,
+   270,
+   23,
+   288,
+   1,
+   26,
+   26,
+   10986,
+   39588,
+   23,
+   286,
+   23,
+   1748,
+   1,
+   27332,
+   44738,
+   118768,
+   11508,
+   23016,
+   41736,
+   6,
+   13458,
+   2319,
+   874,
+   286,
+   1,
+   11508,
+   6,
+   41736,
+   26916,
+   13458,
+   72478,
+   13666,
+   217434
+  ],
+  "src": "layers_shk_overlay/heat.png"
+ },
+ "IGS/shk_pga475_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#8cc7c4",
+   "#b3dae9",
+   "#b9de95",
+   "#d23a22",
+   "#dceef6",
+   "#ec6d2b",
+   "#eef08c",
+   "#f7a643",
+   "#f9d35e"
+  ],
+  "pixels": [
+   985711,
+   2124209,
+   570345,
+   96717,
+   8856958,
+   452287,
+   652452,
+   246951,
+   382699
+  ],
+  "src": "layers_shk_pga475/heat_overlay.png"
+ },
+ "IGS/shk_sa02_2475_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#62101a",
+   "#8cc7c4",
+   "#a01c1c",
+   "#b3dae9",
+   "#b9de95",
+   "#d23a22",
+   "#dceef6",
+   "#ec6d2b",
+   "#eef08c",
+   "#f7a643",
+   "#f9d35e"
+  ],
+  "pixels": [
+   223421,
+   7243869,
+   269995,
+   3727868,
+   712236,
+   338605,
+   2456452,
+   572369,
+   822962,
+   351454,
+   501865
+  ],
+  "src": "layers_shk_sa02_2475/heat_overlay.png"
+ },
+ "IGS/shk_sa10_2475_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#8cc7c4",
+   "#b3dae9",
+   "#b9de95",
+   "#dceef6",
+   "#ec6d2b",
+   "#eef08c",
+   "#f7a643",
+   "#f9d35e"
+  ],
+  "pixels": [
+   1302789,
+   1915085,
+   773182,
+   7113682,
+   340390,
+   783301,
+   285021,
+   387113
+  ],
+  "src": "layers_shk_sa10_2475/heat_overlay.png"
+ },
+ "IGS/so_moisture_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#2f6ea8",
+   "#6fcfc2",
+   "#7fb4d8",
+   "#c9d77a",
+   "#e8a37b",
+   "#f3d98c"
+  ],
+  "pixels": [
+   622272,
+   120640,
+   2177140,
+   1217268,
+   232400,
+   318404
+  ],
+  "src": "layers_so_moisture/heat_overlay.png"
+ },
+ "IGS/so_overlay_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#2e6b3c",
+   "#4a3426",
+   "#86c06d",
+   "#a99fd6",
+   "#a9cfe3",
+   "#b8312f",
+   "#c7a07a",
+   "#c9c9c9",
+   "#d94fb5",
+   "#d9b23c",
+   "#ec8f43",
+   "#f3e4b2",
+   "#f6cdcd",
+   "#ffffff"
+  ],
+  "pixels": [
+   550212,
+   26360,
+   989432,
+   385288,
+   394008,
+   373500,
+   675208,
+   6228,
+   42428,
+   85060,
+   420996,
+   360916,
+   778724,
+   3374816
+  ],
+  "src": "layers_so_overlay/heat.png"
+ },
+ "IGS/so_soc_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#3b2716",
+   "#6a4a29",
+   "#9a7240",
+   "#c9a463",
+   "#e6cf96",
+   "#fbf2d5"
+  ],
+  "pixels": [
+   419412,
+   377296,
+   277188,
+   1025412,
+   1652612,
+   1330212
+  ],
+  "src": "layers_so_soc/heat_overlay.png"
+ },
+ "IGS/so_suit_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#2f7d3a",
+   "#79b65a",
+   "#c8d97a",
+   "#f1df9b"
+  ],
+  "pixels": [
+   873744,
+   778268,
+   1126440,
+   889000
+  ],
+  "src": "layers_so_suit/heat_overlay.png"
+ },
+ "IGS/sz_overlay_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#7a1010",
+   "#a6db8f",
+   "#c81e1e",
+   "#d9f0d3",
+   "#ec5a2a",
+   "#f6f07e",
+   "#f79a3a",
+   "#fbcd4b",
+   "#ffffff"
+  ],
+  "pixels": [
+   90213,
+   1472134,
+   177879,
+   1550018,
+   381370,
+   1555634,
+   589954,
+   1041724,
+   25141074
+  ],
+  "src": "layers_sz_overlay/heat.png"
+ },
+ "IGS/tsu_overlay_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#08519c",
+   "#3182bd",
+   "#6baed6",
+   "#9ecae1",
+   "#cfe3f2",
+   "#f1f7fc"
+  ],
+  "pixels": [
+   2344021,
+   5951845,
+   6544191,
+   4919187,
+   2649405,
+   490967
+  ],
+  "src": "layers_tsu_overlay/heat.png"
+ },
+ "IGS/vh_aloft_fill.png": {
+  "kind": "indexed",
+  "colours": [
+   "#034e7b",
+   "#0570b0",
+   "#3690c0",
+   "#74a9cf",
+   "#a6bddb",
+   "#d0d1e6",
+   "#ece7f2"
+  ],
+  "pixels": [
+   47145,
+   554156,
+   1634251,
+   3739906,
+   2908500,
+   2367633,
+   807415
+  ],
+  "src": "layers_vh_aloft/heat_overlay.png"
+ },
+ "IGS/vh_overlay_fill.png": {
+  "kind": "rgba",
+  "colours": 288,
+  "src": "layers_vh_overlay/heat.png"
+ }
+}
