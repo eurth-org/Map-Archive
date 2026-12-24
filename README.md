@@ -166,9 +166,13 @@ Maps of the Alemi Cartographic Society (O'polis, Orioni), the reference maps of 
 
 | Map | Title | Map | Overlay | PSD (map, overlay) |
 |---|---|---|---|---|
-| Köppen 23-12-2026 | Köppen–Geiger Climate Map of Eurth | [`EurthKoppenMap_23122026.png`](Eurth/Map/EurthKoppenMap_23122026.png) | [`EurthKoppen_overlay_23122026.png`](Eurth/Overlay/EurthKoppen_overlay_23122026.png) | [`EurthKoppenMap_23122026.psd`](Eurth/PSD/EurthKoppenMap_23122026.psd)<br>[`EurthKoppen_overlay_23122026.psd`](Eurth/PSD/EurthKoppen_overlay_23122026.psd) |
+| Köppen 24-12-2026 | Köppen–Geiger Climate Map of Eurth (current) | [`EurthKoppenMap_24122026.png`](Eurth/Map/EurthKoppenMap_24122026.png) | [`EurthKoppen_overlay_24122026.png`](Eurth/Overlay/EurthKoppen_overlay_24122026.png) | [`EurthKoppenMap_24122026.psd`](Eurth/PSD/EurthKoppenMap_24122026.psd)<br>[`EurthKoppen_overlay_24122026.psd`](Eurth/PSD/EurthKoppen_overlay_24122026.psd) |
+| Köppen 23-12-2026 | Köppen–Geiger Climate Map of Eurth (previous edition) | [`EurthKoppenMap_23122026.png`](Eurth/Map/EurthKoppenMap_23122026.png) | [`EurthKoppen_overlay_23122026.png`](Eurth/Overlay/EurthKoppen_overlay_23122026.png) | [`EurthKoppenMap_23122026.psd`](Eurth/PSD/EurthKoppenMap_23122026.psd)<br>[`EurthKoppen_overlay_23122026.psd`](Eurth/PSD/EurthKoppen_overlay_23122026.psd) |
 
-The Köppen–Geiger map of 23 December 2026 is the classification of record of IOAA Plate 5a. It revises the
+The Köppen–Geiger map of 24 December 2026 is the classification of record of IOAA Plate 5a: the map of 23 December with
+the class edges along parallels given an irregular course and, outside Tavok and the protected nations, the classes the
+revision's rules give on the coasts the older nations raster had held. The edition of 23 December is kept as it was
+last published. The map of 23 December 2026 It revises the
 edition of 19 December 2026 (itself a revision of that of 14 December): about 6.4 million km² (5.7 % of the land)
 take the class that relief and latitude call for, along smooth limits instead of straight lines of latitude (the
 Cfb/Cfc limit, the tree line, the dry-summer limit in mountains, continental climates in the subtropics, tropical
